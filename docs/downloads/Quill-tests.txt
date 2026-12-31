@@ -1,0 +1,36 @@
+sandbox_extension_consume failed: 1 (Operation not permitted)
+PASS: 23 themes, C++ style configuration, preview and rollback
+PASS: preferences, five toolbar styles, tab position, search preferences, insertion pairs, word completion, new-document defaults
+Launch tabs 1 visible 1
+Plus button tabs 2 visible 1
+New document tabs 3 visible 1
+First file tabs 4 visible 1
+Second file tabs 5 visible 1
+Reopen file tabs 5 visible 1
+PASS: drop, switch, undo and save active file only
+Close one tab tabs 4 visible 1
+Close all but active tabs 1 visible 1
+PASS: find, wrap navigation, replacement, mark, search results, document map and active split
+Menu items: 477 Language modes: 94
+Missing: []
+PASS: language modes, formats, line actions, bookmarks
+PASS: multi-selection, marks, columns, fold levels, shared text, 3 byte tables
+PASS JSON Tools format, compact, check, navigate, malformed and Unicode input
+PASS XML Tools format, compact, check, navigate, malformed and Unicode input
+PASS: menus, document creation, UTF-8 BOM, CRLF, case, duplicate, edited state
+PASS extensions round trip + strict rejection testfiles/big_random.json
+PASS round trip testfiles/random_tweet.json
+PASS malformed rejection testfiles/small/ANSI bad json.json
+PASS malformed rejection testfiles/small/bad_json.json
+PASS round trip testfiles/small/baseball2.json
+PASS extensions round trip + strict rejection testfiles/small/example_ini.json
+PASS round trip testfiles/small/kitchen_sink_example.json
+PASS round trip testfiles/small/kitchen_sink_schema.json
+PASS round trip testfiles/small/recursive_foo_schema.json
+PASS round trip testfiles/small/silly_example_json_csvlint.json
+PASS round trip testfiles/small/subsmall/google indent style example.json
+PASS extensions round trip + strict rejection testfiles/small/subsmall/more_simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/sort form example.json
+PASS round trip testfiles/small/subsmall/weird_keys.json
+PASS round trip testfiles/tweet_schema.json

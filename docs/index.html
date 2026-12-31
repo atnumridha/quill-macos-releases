@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quill for Mac — A native Notepad++ alternative for macOS</title>
+<meta name="description" content="Explore Quill, an independent native Mac text editor with Notepad++-style tabs, search in files, 23 themes, XML and JSON tools. See screenshots and get the Swift source.">
+<link rel="canonical" href="https://atnumridha.github.io/quill-macos-releases/">
+<link rel="icon" href="images/quill.png">
+<meta property="og:title" content="Quill for Mac">
+<meta property="og:description" content="A native macOS text editor with familiar Notepad++ controls and a Swift codebase.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://atnumridha.github.io/quill-macos-releases/">
+<meta property="og:image" content="https://atnumridha.github.io/quill-macos-releases/images/editor.png">
+<meta name="theme-color" content="#123c38">
+<link rel="stylesheet" href="quill.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Quill for Mac","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 13 or later on Apple silicon","softwareVersion":"1.5.0-rc.1","url":"https://atnumridha.github.io/quill-macos-releases/","description":"Independent native macOS text and code editor with tabs, search, syntax highlighting and structured data tools.","screenshot":"https://atnumridha.github.io/quill-macos-releases/images/editor.png","license":"https://www.gnu.org/licenses/gpl-3.0.html"}
+</script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="images/quill.png" width="51" height="51" alt="">Quill</a><nav aria-label="Main"><a href="#compatibility">Compatibility</a><a href="#release">Releases</a><a href="https://github.com/atnumridha/quill-macos-releases">GitHub</a></nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<h1>Quill for Mac</h1>
+<p>A native Mac text editor for people who know their way around Notepad++.</p>
+<p class="body">Keep files in tabs, jump between search results and format JSON or XML. Quill runs directly on Apple silicon.</p>
+<a class="primary" href="#release">Get the preview</a>
+<small>macOS 13 or later</small>
+</div>
+<figure>
+<div class="shots" role="group" aria-label="Choose a screenshot">
+<button aria-pressed="true" data-image="editor">Editor</button><button aria-pressed="false" data-image="themes">Themes</button><button aria-pressed="false" data-image="tabs">Tab settings</button>
+</div>
+<a id="zoom" href="images/editor.png" aria-label="Open screenshot at full size"><img id="screen" src="images/editor.png" width="2160" height="1380" alt="Quill editing C++ with two tabs, a bookmark, folding controls and a status bar"></a>
+<figcaption aria-live="polite">Editor preview. Select the image to enlarge it.</figcaption>
+</figure>
+</section>
+<section class="sheet" id="compatibility">
+<h2>Coming from <br>Notepad++?</h2>
+<div>
+<p>Quill is an independent alternative for Mac. The original Windows application and its DLL plugins use a different runtime.</p>
+<details open><summary>What carries over?</summary><p>The toolbar order, document tabs, shortcuts and color schemes draw on Notepad++ 8.9.9.1. Open several files in one window and use Control+Tab to move between them. Use the + button for a blank document.</p></details>
+<details><summary>Which plugins can I use?</summary><p>Native Swift tools cover selected XML Tools, JSON Tools, JSON Viewer, MIME Tools, NppConverter and NppExport commands. XML supports formatting and XPath node queries. JSON supports a tree viewer, compression and strict syntax checks. Windows plugin DLLs cannot run in Quill.</p></details>
+<details><summary>How close is the preview?</summary><p>The current build resolves 477 of 481 reference menu commands to Mac handlers. That count measures routing. Live Windows comparisons and full interface parity are still outstanding. <a href="downloads/Quill-command-coverage.csv">Read the command audit</a> or <a href="downloads/Quill-tests.txt">review the test results</a>.</p></details>
+</div>
+</section>
+<section class="sheet" id="release">
+<h2>Get the preview</h2>
+<div>
+<h3>Quill 1.5.0-rc.1</h3>
+<p>This developer preview is available as source. Build it with Python 3.10 or later and the Apple Swift toolchain. The README includes setup and test instructions. A signed, notarized Mac download is pending.</p>
+<a class="primary" href="downloads/Quill-1.5.0-rc.1-source.zip" download>Download Swift source</a>
+<p class="minor"><a href="SHA256SUMS">SHA-256 checksum</a> &nbsp; <a href="https://github.com/atnumridha/quill-macos-releases/releases">GitHub releases</a></p>
+</div>
+</section>
+</main>
+<footer><div>Quill is independent of the Notepad++ project.</div><nav aria-label="Legal"><a href="downloads/PRIVACY.md">Privacy</a><a href="downloads/NOTICE.md">Notices</a><a href="downloads/LICENSE">GPLv3</a></nav></footer>
+<script src="gallery.js"></script>
+</body>
+</html>

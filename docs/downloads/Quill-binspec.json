@@ -1,0 +1,190 @@
+{
+  "editor": "5518ad65f576b993c48da1878bda83a62f7a101d246aefab472379ca8800390c",
+  "generator": "binspec 0.10.0",
+  "plugins": {
+    "NppConverter.dll": {
+      "sha256": "4ac632a0a7a2bbb8a7f87129527bd730363aa1c6ec96647dbe82ba6021fc99a8",
+      "architecture": "x86_64",
+      "libraries": [
+        "KERNEL32.dll",
+        "SHLWAPI.dll",
+        "USER32.dll"
+      ],
+      "exports": [
+        "setInfo",
+        "getName",
+        "getFuncsArray",
+        "beNotified",
+        "isUnicode",
+        "messageProc"
+      ],
+      "registration": "complete"
+    },
+    "mimeTools.dll": {
+      "sha256": "130fef8319c627f14e2fedaadc1adeadfe0a9a3435540f593fdaf4d4ecd13393",
+      "architecture": "x86_64",
+      "libraries": [
+        "KERNEL32.dll",
+        "USER32.dll"
+      ],
+      "exports": [
+        "beNotified",
+        "getFuncsArray",
+        "getName",
+        "isUnicode",
+        "messageProc",
+        "setInfo"
+      ],
+      "registration": "complete"
+    },
+    "NppExport.dll": {
+      "sha256": "8fa926c1903bff4b407c93d991f49249aa3ba420982e0903b46a43a0b725ff90",
+      "architecture": "x86_64",
+      "libraries": [
+        "COMDLG32.dll",
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "SHLWAPI.dll",
+        "USER32.dll"
+      ],
+      "exports": [
+        "setInfo",
+        "getName",
+        "getFuncsArray",
+        "beNotified",
+        "messageProc",
+        "isUnicode"
+      ],
+      "registration": "complete"
+    }
+  },
+  "quill": {
+    "architecture": "aarch64",
+    "format": "Mach-O",
+    "os": "darwin",
+    "sha256": "824d5fc7077f49aa6b384b03af46fc4a7b521526174a50267925e5f1185772f9",
+    "generator": "binspec 0.10.0"
+  },
+  "optionalPlugins": [
+    {
+      "plugin": "JSON Tools",
+      "version": "8.6",
+      "archive": "https://github.com/molsonkiko/JsonToolsNppPlugin/releases/download/v8.6/Release_x64.zip",
+      "verifiedArchiveSHA256": "5a1aafb53df2435bc776d44006d46f79006b83f7f2e567b92e47299538e24ce8",
+      "dllSHA256": "b7f77c006654c6b2b829f3d1f680bdf8419a2c5314b7cb29aede1f4c6f17e3ca",
+      "architecture": "cil",
+      "libraries": [
+        "mscoree.dll",
+        "System.Windows.Forms.Form",
+        "System.Windows.Forms.Label",
+        "System.Windows.Forms.DialogResult",
+        "System.Windows.Forms.MessageBoxButtons",
+        "System.Windows.Forms.MessageBoxIcon",
+        "System.Windows.Forms.KeyEventArgs",
+        "System.Windows.Forms.Keys",
+        "System.Windows.Forms.SelectedGridItemChangedEventArgs",
+        "System.Windows.Forms.GridItem",
+        "System.Windows.Forms.Control",
+        "System.Windows.Forms.KeyEventHandler",
+        "System.Windows.Forms.ContainerControl",
+        "System.Windows.Forms.AutoScaleMode",
+        "System.Windows.Forms.FormStartPosition",
+        "System.Windows.Forms.Button",
+        "System.Windows.Forms.AnchorStyles",
+        "System.Windows.Forms.ButtonBase",
+        "System.Windows.Forms.PropertyGrid",
+        "System.Windows.Forms.Layout.ArrangedElementCollection",
+        "System.Windows.Forms.SelectedGridItemChangedEventHandler",
+        "System.Windows.Forms.TreeView",
+        "System.Windows.Forms.TextBox",
+        "System.Windows.Forms.FileDialog",
+        "System.Windows.Forms.OpenFileDialog",
+        "System.Windows.Forms.CommonDialog",
+        "System.Windows.Forms.MessageBox",
+        "System.Windows.Forms.DataGridView",
+        "System.Windows.Forms.LinkLabel",
+        "System.Windows.Forms.GroupBox",
+        "System.Windows.Forms.ListBox",
+        "System.Windows.Forms.ComboBox",
+        "System.Windows.Forms.DataGridViewCellStyle",
+        "System.Windows.Forms.Clipboard",
+        "System.Windows.Forms.CheckBox",
+        "System.Windows.Forms.LinkArea",
+        "System.Windows.Forms.TreeNode",
+        "System.Windows.Forms.TreeNodeCollection",
+        "System.Windows.Forms.ListControl",
+        "System.Windows.Forms.LinkLabelLinkClickedEventArgs"
+      ],
+      "originalMenuLabelsUsed": [
+        "Pretty-print current JSON file",
+        "Compress current JSON file",
+        "Check JSON syntax now",
+        "Open JSON tree viewer",
+        "Path to current position"
+      ],
+      "execution": "Swift implementation only. Original binary inspected statically."
+    },
+    {
+      "plugin": "JSON Viewer",
+      "version": "2.2.0.0",
+      "archive": "https://github.com/NPP-JSONViewer/JSON-Viewer/releases/download/v2.2.0.0/NppJSONViewer_x64_Release.zip",
+      "verifiedArchiveSHA256": "86573e79adc2aba3e4e07d73cd085641275f8b4eb20cc68519961f9a9bfee273",
+      "dllSHA256": "20eacf89d70bf2de31bca8ab1d2a113dffde01ed267022526c14a9d871b7f768",
+      "architecture": "x86_64",
+      "libraries": [
+        "GDI32.dll",
+        "KERNEL32.dll",
+        "SHELL32.dll",
+        "SHLWAPI.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "VERSION.dll"
+      ],
+      "originalMenuLabelsUsed": [
+        "Format JSON",
+        "Compress JSON",
+        "Show JSON Viewer",
+        "Sort by key (ascending)"
+      ],
+      "execution": "Swift implementation only. Original binary inspected statically."
+    },
+    {
+      "plugin": "XML Tools",
+      "version": "3.1.1.13",
+      "archive": "https://github.com/morbac/xmltools/releases/download/3.1.1.13/XMLTools-3.1.1.13-x64.zip",
+      "verifiedArchiveSHA256": "7631ea990e731172e28e9fe85ac4861185c0292143603b9486bc969cc8e8e046",
+      "dllSHA256": "1329ecf5572250c22f47476630810612aa7adb644156fb955d16e6199806acfb",
+      "architecture": "x86_64",
+      "libraries": [
+        "ADVAPI32.dll",
+        "GDI32.dll",
+        "IMM32.dll",
+        "KERNEL32.dll",
+        "MSIMG32.dll",
+        "OLEACC.dll",
+        "OLEAUT32.dll",
+        "SHELL32.dll",
+        "SHLWAPI.dll",
+        "USER32.dll",
+        "UxTheme.dll",
+        "WINMM.dll",
+        "WINSPOOL.DRV",
+        "gdiplus.dll",
+        "ole32.dll"
+      ],
+      "originalMenuLabelsUsed": [
+        "Pretty print",
+        "Linearize",
+        "Check XML syntax now",
+        "Current XML Path",
+        "Evaluate XPath expression..."
+      ],
+      "execution": "Swift implementation only. Original binary inspected statically."
+    }
+  ],
+  "comparison": {
+    "originalMenuIDs": 481,
+    "resolvedAppKitTargets": 477,
+    "windowsExecution": false
+  }
+}

@@ -1,0 +1,17 @@
+const buttons = document.querySelectorAll('.shots button');
+const image = document.querySelector('#screen');
+const descriptions = {
+  editor: 'Quill editing C++ with two tabs, a bookmark, folding controls and a status bar',
+  themes: 'Style Configurator showing the DarkModeDefault theme for C++',
+  tabs: 'Tab Bar preferences including vertical, multi-line, pin and close controls'
+};
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    const id = button.dataset.image;
+    image.src = 'images/' + id + '.png';
+    image.alt = descriptions[id];
+    document.querySelector('#zoom').href = image.src;
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b === button));
+    document.querySelector('figcaption').textContent = button.textContent + ' preview. Select the image to enlarge it.';
+  });
+}
