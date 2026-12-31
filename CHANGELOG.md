@@ -1,6 +1,89 @@
 # Quill changelog
 
-## 1.5.0-rc.2 · Private release candidate
+## 1.5.0-rc.15 · Development candidate
+
+- Added 20 JSON Tools properties, including all seven JSON formatting options. Pretty printing now defaults to four spaces. Enable remember_comments before formatting to preserve comments. Duplicate keys and unmodified number tokens retain their spelling.
+- Added type icons, item counts and configurable JSON tree paths. Added optional automatic syntax checks, schema issue limits and random array size bounds.
+- Extended the RemesPath evaluator with formatting, string, collection and statistical functions. The package comparison now checks all 466 cases in the v8.6 main expected-result table, including one derived from the upstream CSV regex template. It compares parsed values with numeric tolerance, without running the Windows DLL. This does not cover all error handling, nondeterministic behavior or UI interactions.
+
+## 1.5.0-rc.14 · Development candidate
+
+- JSON Tools now has its own Find/replace panel. Search selected branches, keys and values with literal text, regex or math. Replace all changes values only.
+- RemesPath assignments modify the active document in one undo step. The worker validates edits before returning them. Edits preserve surrounding whitespace and JSON Lines separators. Added variables, loops, formatted strings, capture groups and regex replacement expressions.
+- Added Tests/statement_cases.py to compare 10 assignments, 6 expected errors and 21 complex queries. Use --statement-tests with the v8.6 RemesPathTests.cs file when packaging.
+
+## 1.5.0-rc.13 · Development candidate
+
+- Added the JSON Tools CSV sheet with four strategies, key separator, delimiter, line endings, Boolean conversion and column order. Escape cancels the sheet and discards pending results.
+- Added the RemesPath functions s_csv, to_csv and to_records. CSV export preserves the original spelling of unmodified numeric tokens.
+- Added Tests/csv_cases.py and an optional --csv-tests path to JsonTabularizerTests.cs when packaging. The runner compares 29 table structures and 38 exact CSV strings from JsonTools v8.6. It normalizes a trailing decimal in one JSON5 fixture before parsing.
+
+## 1.5.0-rc.12 · Development candidate
+
+- Added a right-docked JSON Tools query panel for JSON and JSON Lines, preserving saved dock positions. Read-only RemesPath queries support filters, projections, grouping and sorting.
+- Added source navigation for filtered values and JSON and CSV export to new tabs. Computed values have no source selection.
+- Added Tests/query_cases.py for comparisons against the first result table in JsonTools v8.6 RemesPathTests.cs. Pass the test file, packaged QuillJSON helper and a report filename in that order. The comparator checks parsed JSON values with a numerical tolerance of 1e-12 and ignores formatting and object order. It excludes cases it cannot decode. It does not run the Windows plugin.
+
+## 1.5.0-rc.11 · Development candidate
+
+- Quill now manages restoration of the shared document window. Added a file-and-draft relaunch test after a quit timeout involving a registered document outside the tab list. The origin of that extra document is unconfirmed.
+- Added local JSON schema validation, file pattern mappings, schema inference and random example generation in a native Swift helper.
+- Added a dockable JSON diagnostic grid with UTF-8 positions, selection, refresh and export. Added YAML conversion and embedded JSON selection.
+- Added comparison tooling for JsonTools v8.6 schema fixtures. Validation follows the plugin subset. Unsupported keywords, complex pattern generation and syntax recovery remain incomplete.
+
+## 1.5.0-rc.10 · Development candidate
+
+- Added namespace-aware XPath evaluation with results, source navigation and copying. Added local XSD validation with error navigation, opt-in save checks and XSLT 1.0 transformation to a new tab.
+- Recovered 27 XML Tools controls from the pinned original DLL. Added a native Swift helper using the system XML libraries and a separate signing step.
+- Use self-contained schemas and stylesheets. External imports, scripts, network loads and non-UTF-8 companion files remain unsupported. Windows binary plugins and full visual parity remain open.
+
+## 1.5.0-rc.9 · Development candidate
+
+- Separated Document List, Folder as Workspace, three Project Panels and the four plugin trees. Each can be grouped, moved, floated and closed independently.
+- Added Notepad++ workspace XML, virtual folders, reference editing, workspace copies and project-scoped search and replacement. Folder browsing now supports multiple roots and refreshes expanded directories.
+- Windows paths require manual mapping to a Mac path. Large directory imports can pause the UI. Native plugins and visual parity remain incomplete.
+
+## 1.5.0-rc.8 · Development candidate
+
+- Added resizable docks on four edges, floating panel groups, tab reordering, drag previews and double-click detachment. Panels follow the active editor when switching documents.
+- Document List, folder navigation and plugin trees still share a navigator slot. They cannot all stay open at the same time. Exact visual parity and Windows plugin compatibility remain open.
+
+## 1.5.0-rc.7 · Development candidate
+
+- Added independent left and right tab bars with Move to Other View, Clone to Other View, focus switching, cross-view dragging and a rotatable divider.
+- Separated zoom synchronization from horizontal and vertical scroll synchronization. The Document List groups files by view.
+- Added dual-view recovery, including active tabs, divider placement and shared document identity. Session XML now reads and writes both mainView and subView.
+- Some settings remain shared between clones. Floating docks, Windows binary plugins and full visual and behavioral comparison remain outstanding.
+
+## 1.5.0-rc.6 · Development candidate
+
+- Added a right-side Function List with class and method trees, sorting, filtering, refresh, per-tab state and source navigation. Adapted language definitions from the 8.9.9.1 installer and added an upstream comparison runner.
+- Added document icons, optional extension and path columns, a collapsible group, sorting, keyboard navigation, single-click activation and a shared tab context menu to Document List.
+- The two panels can be shown together. Floating docks and multiple independent tab groups remain incomplete. Parser comparisons cover specific fixtures. The intermittent quit timeout observed in earlier candidates remains under investigation.
+
+## 1.5.0-rc.5 · Development candidate
+
+- Added a searchable, expandable tree with source selection, paths, zoom and refresh for JSON and XML. JSON Viewer follows its version 2.2.0.0 dialog definitions and command sequence.
+- Added Viewer formatting preferences, tab following and optional formatting on open. Ignoring comments removes them from formatted output. File changes remain in memory until saved.
+- Added JSON Lines parsing and conversion, JSON string quoting and unquoting, XML attribute indentation, paths with and without positional predicates, comment handling and XML tag auto-close.
+- This native implementation uses Swift bundles. Windows plugin binaries, exact dialog rendering and a full Windows behavioral comparison remain outstanding.
+
+## 1.5.0-rc.4 · Development candidate
+
+- Search results now retain earlier searches with folding, grouped hits, line and path copying, opening files in tabs, deletion, wrap and purge options. Refine searches in a separate results tab using the matched files or just the matched lines.
+- Added the Incremental Search bar with navigation, match counting, highlighting and top or bottom placement. Rebuilt Go To and Find Characters in Range from the versioned Windows resources.
+- Search history in the results pane lasts for the current process only. Reopening a stale match can require a fresh search. Character range search accepts decimal values between 0 and 255.
+- The native controls and layout still differ from Windows. The project has no verified Windows differential test run or notarized public build.
+
+## 1.5.0-rc.3 · Development candidate
+
+- Rebuilt the five search tabs from Notepad++ 8.9.9.1 dialog 1600. Added horizontal resizing, compact mode, two search buttons, live preview, transparency, swap and copy options, and scoped mark clearing.
+- Corrected directional ranges, selection handling, volatile searches and Select and Find. Added binary, octal and decimal extended escapes.
+- Added numbered and named replacement references, conditional expressions, case controls, and match context. The search engine uses ICU, so Boost-specific patterns and some edge cases still differ.
+- Added Replace in Files and Replace in Projects. These commands check open buffers first. Changed open tabs stay unsaved. After confirmation, closed files are updated directly without an undo history. Use a test folder or make a backup first. Projects currently use folder roots. A large replacement preview can use substantial memory.
+- This build remains under evaluation. Windows differential tests, pixel parity and Apple notarization are outstanding.
+
+## 1.5.0-rc.2 · Developer preview
 
 - Added the Backup preferences page using the 18 controls from installer dialog 6800.
 - Added periodic session snapshots, simple and timestamped save backups, and recovery of unsaved tabs. Changed or missing files with pending edits reopen as detached drafts when Quill detects the conflict.

@@ -1,0 +1,63 @@
+Quill 1.5.0-rc.15 plugin references
+
+JSON Tools 8.6 — archive, DLL, binspec hash and 17 labels matched
+JSON Viewer 2.2.0.0 — archive, DLL, binspec hash and 6 labels matched
+XML Tools 3.1.1.13 — archive, DLL, binspec hash and 18 labels matched
+dialog_101 — 10 control definitions verified
+dialog_102 — 24 control definitions verified
+dialog_2001 — 9 control definitions verified
+dialog_2002 — 10 control definitions verified
+dialog_2004 — 8 control definitions verified
+
+These comparisons cover resource definitions and captions. The native Swift editor does not execute Windows DLLs. No Windows pixel or runtime comparison was performed.
+
+PASS: XML sessions, CRLF and Unicode selections, backups, recovery, lock, conflicts and opt-out
+PASS: Viewer follows opened file and auto-formats in memory
+PASS: XML attributes, comments, auto-close, JSON Lines, precision, paths and string conversion
+PASS: JSON Viewer tree, navigation, refresh, settings, strict isolation and formatting
+PASS: XML XPath dialog, Unicode, namespace bindings, scalar and node results, jump, copy and clear
+PASS: XML XSD dialog, local schema hint, save-time validation, two schema diagnostics, source lines and error navigation
+PASS: XML XSLT settings, parameters, both input orders, new tab, external read rejection
+PASS: JSON schema validation, automatic path mapping, UTF-8 diagnostics, navigation, export, refresh and syntax errors
+PASS: JSON schema inference, random examples, impossible constraints, YAML and embedded JSON selections
+PASS: JSON find and replace, root, keys, values, regex, math, undo, stale queries and JSON Lines
+PASS: JSON Tools settings, formatting, paths, comment retention, schema limit, generation and JSON Lines
+PASS JSON Tools format, compact, check, navigate, malformed and Unicode input
+PASS XML Tools format, compact, check, navigate, malformed and Unicode input
+
+The pinned plugin resource regeneration script produced an identical PluginControls.plist. The 27 XML Tools controls and 34 JSON Viewer controls match the extracted reference metadata. AppKit renders the controls with native metrics. The Swift XML worker uses macOS libxslt and libxml2.
+QuillXML SHA-256 153277a7ff57e433691f9af538f70b0a84e008da39bcd8159e68ad1877a76e60
+
+JsonTools v8.6 171 validation cases, 10 inferred schemas, 0 failures
+QuillJSON SHA-256 60203ef2fe8bc1e7f06d0761a568c728ab8937cc164e9c4be91c974ef85cbebb
+Tests/schema_cases.py reads the original test cases as data, checks the pinned release ZIP and reconstructs the invalid tweet example using the same property mutation. The comparison includes 63 primitive checks and 108 explicit validation examples, plus 10 structural comparisons of inferred schema objects. It does not run the original Windows plugin. Unsupported keywords and complex generation remain outside these checks.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Tests/JsonSchemaValidatorTests.cs
+SHA-256 2d9f4bdecfd4331da96145594fa52e03d29065350fde16842912d814b5e7448c
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Tests/JsonSchemaTests.cs
+SHA-256 588b70258af1389192a5e2396301b2f6dee2d10b710e7e810fd471ca8320a3da
+
+RemesPath result comparison against the first v8.6 result table
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Tests/RemesPathTests.cs
+SHA-256 47865cd1f3ba1f2d19a533285112767b65b0a3d8f74ec1d6656d5b15d12e1b66
+466 matches, 0 differences, 0 excluded from 466 cases.
+The test compares parsed JSON and tolerates relative numeric error up to 1e-12. Object order and formatting are ignored. See Plugins/query-results.json for individual comparisons. Some functions and specialized dialogs remain incomplete.
+
+JSON Tools v8.6 CSV testing
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Tests/JsonTabularizerTests.cs
+SHA-256 01d50850ab1d3a8f54f934e8429fb8916af975817d10bfe43233033a021038b9
+All 29 structural comparisons and 38 exact CSV strings passed. One JSON5 trailing decimal was spelled with a trailing zero for strict JSON. The 24 CSV and record queries also passed.
+13 visible control rectangles checked against JsonToCsvForm.Designer.cs. 10 labels verified in the original DLL and native source. These checks do not compare rendered pixels.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Forms/JsonToCsvForm.Designer.cs
+
+JSON Tools v8.6 Find/replace and statement testing
+All 10 assignment inputs returned the expected JSON and mutated source, 6 invalid assignments failed as expected, and 21 complex queries returned expected JSON. Comparison ignores object key order and whitespace. No previous passing query failed.
+18 control rectangles checked against FindReplaceForm.Designer.cs, excluding the variable-height group border. 14 captions checked in DLL metadata and Swift source. Native AppKit controls, fonts and rendering differ.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Forms/FindReplaceForm.Designer.cs
+
+JSON Tools v8.6 property grid and query tests
+20 property names verified against assembly metadata and Settings.cs. Other upstream properties include auto_try_guess_csv_delim_newline, extended_ascii_strings, generate_random_patterns, keyboard_shortcuts, logger_level, offer_to_show_lint, skip_api_request_and_fuzz_tests, toolbar_icons, use_npp_styling.
+The comparison covers all 466 entries in the primary expected-result table. 465 retain their previous query and expected result. The regex string case expands the original C# CSV template in Python. Tests compare decoded values using a 1e-12 relative tolerance and ignore object ordering. They exclude separate fuzz, randomness and invalid query suites.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Utils/Settings.cs
+SHA-256 eb9fa6c8d6eec0d33b5b16731e8fd1d7a938dd2fa4114f4dac4f61502a1a17e4
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/JSONTools/RemesPathFunctions.cs
+SHA-256 123cc639129312e7b9a93bda265b95e2ec173de79f4791c17c3b0a0102cfdcda

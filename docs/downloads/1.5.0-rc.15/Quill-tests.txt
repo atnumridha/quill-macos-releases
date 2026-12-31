@@ -1,0 +1,206 @@
+sandbox_extension_consume failed: 1 (Operation not permitted)
+PASS: 23 themes, C++ style configuration, preview and rollback
+PASS: preferences, five toolbar styles, tab position, search preferences, insertion pairs, word completion, new-document defaults
+PASS: XML sessions, CRLF and Unicode selections, backups, recovery, lock, conflicts and opt-out
+Launch tabs 1 visible 1
+Plus button tabs 2 visible 1
+New document tabs 3 visible 1
+First file tabs 4 visible 1
+Second file tabs 5 visible 1
+Reopen file tabs 5 visible 1
+PASS: drop, switch, undo and save active file only
+Close one tab tabs 4 visible 1
+Close all but active tabs 1 visible 1
+PASS: Active file edit, undo and save after clicking across views
+PASS: Cross-view tab drag, pane click and independent tab order
+PASS: Dual-view Document List, recovery, XML import and export, UTF-16 clone selections
+PASS: Move and Clone, independent views, four rotations, relative scrolling, zoom, shared edits and clone-only close
+PASS: Viewer follows opened file and auto-formats in memory
+PASS: XML attributes, comments, auto-close, JSON Lines, precision, paths and string conversion
+PASS: JSON Viewer tree, navigation, refresh, settings, strict isolation and formatting
+PASS: Document List columns, collapse, activate tab and independent panels
+PASS: Function List right dock, classes, filter, sort, jump, edit, reload, per-tab state
+PASS: Docking, title drag, edge snap, tab selection and reorder, group and single float, return, resize and window transfer
+PASS: Three project panels, folder roots, independent plugin trees, dock transfer and directory refresh
+PASS: Notepad++ workspace XML import, virtual edits, reordering, Save a Copy As, relative paths and recovery
+PASS: XML XPath dialog, Unicode, namespace bindings, scalar and node results, jump, copy and clear
+PASS: XML XSD dialog, local schema hint, save-time validation, two schema diagnostics, source lines and error navigation
+PASS: XML XSLT settings, parameters, both input orders, new tab, external read rejection
+PASS: JSON schema validation, automatic path mapping, UTF-8 diagnostics, navigation, export, refresh and syntax errors
+PASS: JSON schema inference, random examples, impossible constraints, YAML and embedded JSON selections
+PASS: CSV dialog defaults, errors, nested fields, column order, CRLF bytes and cancellation
+PASS: RemesPath filters, projections, source spans, tabs, CSV, errors, refresh and JSON Lines
+PASS: JSON find and replace, root, keys, values, regex, math, undo, stale queries and JSON Lines
+PASS: JSON Tools settings, formatting, paths, comment retention, schema limit, generation and JSON Lines
+PASS: find, wrap navigation, replacement, mark, search results, document map and active split
+PASS: search history, grouped highlights, cross-tab navigation, fold, delete, copy, open paths, purge and secondary search
+PASS: incremental search options, counts, tab changes, both positions, Go To lines and UTF-8 offsets, decimal character ranges
+PASS: five installer search tabs, compact mode, preview, two directions, six Replace All scopes and volatile search
+PASS: substitution references, case controls, conditionals, literal modes, Unicode and zero-width matches
+PASS: folder and project replacement engine, filters, encoding, open buffers, binary and conflict handling
+PASS: Project replacement excludes a same-name file outside the project
+PASS: Replace in Files cancellation and Replace in Projects confirmation through native controls
+Menu items: 477 Language modes: 94
+Missing: []
+PASS: language modes, formats, line actions, bookmarks
+PASS: multi-selection, marks, columns, fold levels, shared text, 3 byte tables
+PASS JSON Tools format, compact, check, navigate, malformed and Unicode input
+PASS XML Tools format, compact, check, navigate, malformed and Unicode input
+PASS: menus, document creation, UTF-8 BOM, CRLF, case, duplicate, edited state
+PASS extensions round trip + strict rejection testfiles/big_random.json
+PASS round trip testfiles/random_tweet.json
+PASS malformed rejection testfiles/small/ANSI bad json.json
+PASS malformed rejection testfiles/small/bad_json.json
+PASS round trip testfiles/small/baseball2.json
+PASS extensions round trip + strict rejection testfiles/small/example_ini.json
+PASS round trip testfiles/small/kitchen_sink_example.json
+PASS round trip testfiles/small/kitchen_sink_schema.json
+PASS round trip testfiles/small/recursive_foo_schema.json
+PASS round trip testfiles/small/silly_example_json_csvlint.json
+PASS round trip testfiles/small/subsmall/google indent style example.json
+PASS extensions round trip + strict rejection testfiles/small/subsmall/more_simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/sort form example.json
+PASS round trip testfiles/small/subsmall/weird_keys.json
+PASS round trip testfiles/tweet_schema.json
+PASS ada 9 0 []
+PASS asm 18 0 []
+PASS autoit 3 0 []
+PASS bash 7 0 []
+PASS batch 4 0 []
+PASS c 5 0 []
+PASS cpp/1 29 43 []
+PASS cpp 9 6 []
+PASS cs 1 0 []
+PASS css 25 0 []
+PASS d 2 1 []
+PASS fortran 5 0 []
+PASS fortran77 1 0 []
+PASS gdscript 5 2 []
+PASS haskell 5 0 []
+PASS hollywood 8 0 []
+PASS ini 9 0 []
+PASS inno 6 0 []
+PASS java 0 1 []
+PASS javascript 16 1 []
+PASS latex 5 0 []
+PASS lua 1 1 []
+PASS makefile 27 0 []
+PASS nim 19 0 []
+PASS nsis 21 7 []
+PASS pascal 13 7 []
+PASS perl 5 11 []
+PASS php 3 3 []
+PASS powershell 9 0 []
+PASS python/baddeftest 3 2 []
+PASS python/function_space_test 4 0 []
+PASS python 11 2 []
+PASS raku 5 0 []
+PASS ruby 3 0 []
+PASS rust 14 0 []
+PASS sas 2 0 []
+PASS sql/comment_assignment 0 2 []
+PASS sql 0 1 []
+PASS tex 5 0 []
+PASS toml 11 0 []
+PASS typescript 18 0 []
+PASS udl-NppExec 0 13 []
+PASS udl-regexGlobalTest 9 0 []
+PASS vb 1 0 []
+PASS vhdl 7 0 []
+PASS xml 50 0 []
+PASS: real application quit and relaunch with unsaved text
+PASS: real application quit and relaunch with unsaved text
+PASS: real application quit and relaunch with unsaved text
+PASS: real application quit and relaunch with unsaved text
+PASS: Relaunch with file-backed edits and a draft, original disk bytes preserved
+PASS: real application quit and relaunch with unsaved text
+PASS: real application quit and relaunch with unsaved text
+
+Lifecycle details
+Testing app lifecycle basic quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle basic restore
+Testing app lifecycle search-panels quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle search-panels restore
+Testing app lifecycle navigation-panels quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle navigation-panels restore
+Testing app lifecycle two-views quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle two-views restore
+Testing app lifecycle file-and-draft quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle file-and-draft restore
+Testing app lifecycle basic quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle basic restore
+Earlier RC5 and initial RC6 tests exceeded 20 seconds. On the initial RC6 run the controller had two documents while the recovery snapshot contained only one. The final build verifies document identity and synchronizes test startup with the AppKit launch notification. Passing runs cannot establish that this delay is resolved.
+
+JsonTools v8.6 171 validation cases, 10 inferred schemas, 0 failures
+
+RC11 recovery investigation
+The first packaging attempt stopped after a 20-second quit timeout. The controller had a clean file-backed document outside the tab list. Quill correctly refused to certify that snapshot. Its origin is unknown. The new test harness declines external open events and AppKit restoration requests. The shared window uses Quill session restoration. Eight local lifecycle trials and six clean build trials passed, including restoration of unsaved edits to a file and a separate draft without changing disk bytes. The earlier issue has not been proven eliminated.
+
+Local development build trials before packaging
+Testing app lifecycle file-and-draft quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle file-and-draft restore
+PASS: Relaunch with file-backed edits and a draft, original disk bytes preserved
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle basic quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle basic restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle navigation-panels quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle navigation-panels restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle two-views quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle two-views restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle basic quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle basic restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle file-and-draft quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle file-and-draft restore
+PASS: Relaunch with file-backed edits and a draft, original disk bytes preserved
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle basic quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle basic restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle basic quit
+Lifecycle snapshot verified true, remaining documents 0
+Testing app lifecycle basic restore
+PASS: real application quit and relaunch with unsaved text
+
+RemesPath result comparison against the first v8.6 result table
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Tests/RemesPathTests.cs
+SHA-256 47865cd1f3ba1f2d19a533285112767b65b0a3d8f74ec1d6656d5b15d12e1b66
+466 matches, 0 differences, 0 excluded from 466 cases.
+The test compares parsed JSON and tolerates relative numeric error up to 1e-12. Object order and formatting are ignored. See Plugins/query-results.json for individual comparisons. Some functions and specialized dialogs remain incomplete.
+
+JSON Tools v8.6 CSV testing
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Tests/JsonTabularizerTests.cs
+SHA-256 01d50850ab1d3a8f54f934e8429fb8916af975817d10bfe43233033a021038b9
+All 29 structural comparisons and 38 exact CSV strings passed. One JSON5 trailing decimal was spelled with a trailing zero for strict JSON. The 24 CSV and record queries also passed.
+13 visible control rectangles checked against JsonToCsvForm.Designer.cs. 10 labels verified in the original DLL and native source. These checks do not compare rendered pixels.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Forms/JsonToCsvForm.Designer.cs
+
+JSON Tools v8.6 Find/replace and statement testing
+All 10 assignment inputs returned the expected JSON and mutated source, 6 invalid assignments failed as expected, and 21 complex queries returned expected JSON. Comparison ignores object key order and whitespace. No previous passing query failed.
+18 control rectangles checked against FindReplaceForm.Designer.cs, excluding the variable-height group border. 14 captions checked in DLL metadata and Swift source. Native AppKit controls, fonts and rendering differ.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Forms/FindReplaceForm.Designer.cs
+
+JSON Tools v8.6 property grid and query tests
+20 property names verified against assembly metadata and Settings.cs. Other upstream properties include auto_try_guess_csv_delim_newline, extended_ascii_strings, generate_random_patterns, keyboard_shortcuts, logger_level, offer_to_show_lint, skip_api_request_and_fuzz_tests, toolbar_icons, use_npp_styling.
+The comparison covers all 466 entries in the primary expected-result table. 465 retain their previous query and expected result. The regex string case expands the original C# CSV template in Python. Tests compare decoded values using a 1e-12 relative tolerance and ignore object ordering. They exclude separate fuzz, randomness and invalid query suites.
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Utils/Settings.cs
+SHA-256 eb9fa6c8d6eec0d33b5b16731e8fd1d7a938dd2fa4114f4dac4f61502a1a17e4
+https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/JSONTools/RemesPathFunctions.cs
+SHA-256 123cc639129312e7b9a93bda265b95e2ec173de79f4791c17c3b0a0102cfdcda

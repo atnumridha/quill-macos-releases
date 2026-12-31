@@ -2,6 +2,7 @@ const buttons = document.querySelectorAll('.shots button');
 const image = document.querySelector('#screen');
 const descriptions = {
   editor: 'Quill editing C++ with two tabs, a bookmark, folding controls and a status bar',
+  json: 'Quill showing a RemesPath filter, two matching values and the selected name in the original JSON document',
   themes: 'Style Configurator showing the DarkModeDefault theme for C++',
   tabs: 'Tab Bar preferences including vertical, multi-line, pin and close controls'
 };
