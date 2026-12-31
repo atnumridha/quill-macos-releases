@@ -2,6 +2,10 @@
 
 Quill edits local files. The editor has no analytics, advertising SDK, sign-in requirement, or automatic license checks. Changes to settings are stored through macOS preferences. macOS may maintain recent documents, saved state, and diagnostic reports. Clipboard commands use the system clipboard. Saved macros can include text you typed.
 
+The current macro remains in memory across tabs. Saving a macro stores its name, optional shortcut, recorded text and navigation steps in macOS preferences. Do not record secrets. Modify Shortcut/Delete Macro removes a saved entry. Starting a new recording clears the current in-memory steps.
+
+Column Editor saves numeric settings locally in macOS preferences. Its text input stays in memory for the app session. Once inserted, the text is part of the document and follows the normal save and recovery settings.
+
 Workspace roots, project file paths, virtual folder names and a local copy of each project tree, including unsaved project edits, are kept in macOS preferences. Workspace XML contains file references and may include absolute paths. Check these paths before sharing a workspace. To clear a project tree, choose New Workspace in that panel. Remove All clears the Folder as Workspace list.
 
 JSON Tools stores up to 16 recent RemesPath queries locally in `~/Library/Application Support/Quill/JsonTools/recentRemesPathQueries.json5` on quit or when you open query history. Queries can contain literal values from your data. To remove the history, quit Quill and delete this file.

@@ -1,0 +1,165 @@
+Quill 1.5.0-rc.18 native test highlights, build 33
+Menu routing and bundled dialog metadata checked against the binspec export of Notepad++ 8.9.9.1. The rendering tests check for visible document text on macOS. Windows behavior and pixel comparisons remain untested.
+
+27 of 70 reference dialogs in Preferences.plist, 455 matching control definitions
+PASS: 481 command registrations, Terminal request, update proxy and release matching
+PASS: rendered editor shows text and document background
+PASS: 23 themes, C++ style configuration, preview and rollback
+PASS: preferences, five toolbar styles, tab position, search preferences, insertion pairs, word completion, new-document defaults
+PASS: XML sessions, CRLF and Unicode selections, backups, recovery, lock, conflicts and opt-out
+PASS: status widths, CRLF, Unicode, grouped counts, Summary, stream and column selections
+PASS: Column Editor 21 controls, bases, repeat, padding, undo, column shortcuts, multi-selection, validation and read-only
+PASS: Windows dialog layout, actions, natural sorting, ten menu sorts, clipboard, split panes, clone close and modal save
+PASS: macro recording, cursor navigation, cross-tab playback, grouped undo, repetition, EOF progress, shortcuts and saved macro editing
+PASS: Help dialogs, app version, native plugin inventory and clipboard without document text
+Plus button tabs 2 visible 1
+First file tabs 4 visible 1
+Second file tabs 5 visible 1
+Reopen file tabs 5 visible 1
+PASS: drop, switch, undo and save active file only
+PASS: 40 editor and 39 tab entries, styles, pinning, movement, colors, read-only, Copy link, MIME Tools and custom XML
+PASS: Document Switcher, MRU, Control release, reverse wrap, cancel, visual order, right wheel, tab and map previews, both panes and clones
+PASS: rendered tags25 shows text and document background
+PASS: smart selection, Find options, split views, XML and HTML tags, attributes, embedded code and background edits
+PASS: Active file edit, undo and save after clicking across views
+PASS: Cross-view tab drag, pane click and independent tab order
+PASS: Dual-view Document List, recovery, XML import and export, UTF-16 clone selections
+PASS: Move and Clone, independent views, four rotations, relative scrolling, zoom, shared edits and clone-only close
+PASS: Viewer follows opened file and auto-formats in memory
+PASS: XML attributes, comments, auto-close, JSON Lines, precision, paths and string conversion
+PASS: JSON Viewer tree, navigation, refresh, settings, strict isolation and formatting
+PASS: Document List columns, collapse, activate tab and independent panels
+PASS: Function List right dock, classes, filter, sort, jump, edit, reload, per-tab state
+PASS: Docking, title drag, edge snap, tab selection and reorder, group and single float, return, resize and window transfer
+PASS: Three project panels, folder roots, independent plugin trees, dock transfer and directory refresh
+PASS: Notepad++ workspace XML import, virtual edits, reordering, Save a Copy As, relative paths and recovery
+PASS: XML XPath dialog, Unicode, namespace bindings, scalar and node results, jump, copy and clear
+PASS: XML XSD dialog, local schema hint, save-time validation, two schema diagnostics, source lines and error navigation
+PASS: XML XSLT settings, parameters, both input orders, new tab, external read rejection
+PASS: JSON schema validation, automatic path mapping, UTF-8 diagnostics, navigation, export, refresh and syntax errors
+PASS: JSON schema inference, random examples, impossible constraints, YAML and embedded JSON selections
+PASS: CSV dialog defaults, errors, nested fields, column order, CRLF bytes and cancellation
+PASS: RemesPath filters, projections, source spans, tabs, CSV, errors, refresh and JSON Lines
+PASS: JSON find and replace, root, keys, values, regex, math, undo, stale queries and JSON Lines
+PASS: JSON Tools settings, formatting, paths, comment retention, schema limit, generation and JSON Lines
+PASS: JSON toolbar buttons, ordering, visibility, tree icons, default shortcuts and viewer collisions
+PASS: JSON Sort arrays, caret path, five modes, query example, multiple arrays, undo, atomic failure, selection and tab safety
+PASS: upstream INI example 9 sections, 19 values and seven UTF-8 offsets
+PASS: INI tree, queries, multiline navigation, assignment, undo, validation and 16-entry history tab
+PASS: Regex search to JSON, original capture example, numeric columns, CSV modes, Unicode offsets, mutation and undo
+PASS: two-phase progress on 64 JSON files over 8 MB
+PASS: JSON source dialog, folder search, local HTTP fixtures, error and result tabs, prune, history and cancellation
+PASS: find, wrap navigation, replacement, mark, search results, document map and active split
+PASS: search history, grouped highlights, cross-tab navigation, fold, delete, copy, open paths, purge and secondary search
+PASS: incremental search options, counts, tab changes, both positions, Go To lines and UTF-8 offsets, decimal character ranges
+PASS: five installer search tabs, compact mode, preview, two directions, six Replace All scopes and volatile search
+PASS: substitution references, case controls, conditionals, literal modes, Unicode and zero-width matches
+PASS: folder and project replacement engine, filters, encoding, open buffers, binary and conflict handling
+PASS: Project replacement excludes a same-name file outside the project
+PASS: Replace in Files cancellation and Replace in Projects confirmation through native controls
+PASS: language modes, formats, line actions, bookmarks
+PASS: multi-selection, marks, columns, fold levels, shared text, 3 byte tables
+PASS JSON Tools format, compact, check, navigate, malformed and Unicode input
+PASS XML Tools format, compact, check, navigate, malformed and Unicode input
+PASS: menus, document creation, UTF-8 BOM, CRLF, case, duplicate, edited state
+PASS extensions round trip + strict rejection testfiles/big_random.json
+PASS round trip testfiles/random_tweet.json
+PASS malformed rejection testfiles/small/ANSI bad json.json
+PASS malformed rejection testfiles/small/bad_json.json
+PASS round trip testfiles/small/baseball2.json
+PASS extensions round trip + strict rejection testfiles/small/example_ini.json
+PASS round trip testfiles/small/kitchen_sink_example.json
+PASS round trip testfiles/small/kitchen_sink_schema.json
+PASS round trip testfiles/small/recursive_foo_schema.json
+PASS round trip testfiles/small/silly_example_json_csvlint.json
+PASS round trip testfiles/small/subsmall/google indent style example.json
+PASS extensions round trip + strict rejection testfiles/small/subsmall/more_simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/sort form example.json
+PASS round trip testfiles/small/subsmall/weird_keys.json
+PASS round trip testfiles/tweet_schema.json
+PASS: 481 command registrations, Terminal request, update proxy and release matching
+PASS: two-phase progress on 64 JSON files over 8 MB
+PASS: seven upstream JsonGrepper file pattern scenarios with the v8.6 archive and Foundation JSON5 comparison
+PASS: loopback HTTP requests, Accept header, success and HTTP 404
+PASS: JSON source dialog, folder search, local HTTP fixtures, error and result tabs, prune, history and cancellation
+Menu targets: 481 Unresolved: []
+PASS: right-click tracking for editor and tab, selected text and settings XML tab
+481 distinct command IDs resolved. This does not test command behavior.
+Menu targets: 481 Unresolved: []
+PASS: Document Switcher, MRU, Control release, reverse wrap, cancel, visual order, right wheel, tab and map previews, both panes and clones
+481 distinct command IDs resolved. This does not test command behavior.
+Menu targets: 481 Unresolved: []
+PASS: AppKit key events for recording, typing, Down, Left, Ctrl+Shift+P and saved shortcut
+481 distinct command IDs resolved. This does not test command behavior.
+JsonTools v8.6 171 validation cases, 10 inferred schemas, 0 failures
+67 cases, 0 failures
+{'total': 466, 'compared': 466, 'passed': 466, 'excluded': 0}
+assignment 10 of 10
+rejection 6 of 6
+complex 21 of 21
+PASS ada 9 0 []
+PASS asm 18 0 []
+PASS autoit 3 0 []
+PASS bash 7 0 []
+PASS batch 4 0 []
+PASS c 5 0 []
+PASS cpp/1 29 43 []
+PASS cpp 9 6 []
+PASS cs 1 0 []
+PASS css 25 0 []
+PASS d 2 1 []
+PASS fortran 5 0 []
+PASS fortran77 1 0 []
+PASS gdscript 5 2 []
+PASS haskell 5 0 []
+PASS hollywood 8 0 []
+PASS ini 9 0 []
+PASS inno 6 0 []
+PASS java 0 1 []
+PASS javascript 16 1 []
+PASS latex 5 0 []
+PASS lua 1 1 []
+PASS makefile 27 0 []
+PASS nim 19 0 []
+PASS nsis 21 7 []
+PASS pascal 13 7 []
+PASS perl 5 11 []
+PASS php 3 3 []
+PASS powershell 9 0 []
+PASS python/baddeftest 3 2 []
+PASS python/function_space_test 4 0 []
+PASS python 11 2 []
+PASS raku 5 0 []
+PASS ruby 3 0 []
+PASS rust 14 0 []
+PASS sas 2 0 []
+PASS sql/comment_assignment 0 2 []
+PASS sql 0 1 []
+PASS tex 5 0 []
+PASS toml 11 0 []
+PASS typescript 18 0 []
+PASS udl-NppExec 0 13 []
+PASS udl-regexGlobalTest 9 0 []
+PASS vb 1 0 []
+PASS vhdl 7 0 []
+PASS xml 50 0 []
+Testing app lifecycle basic quit
+Testing app lifecycle basic restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle search-panels quit
+Testing app lifecycle search-panels restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle navigation-panels quit
+Testing app lifecycle navigation-panels restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle two-views quit
+Testing app lifecycle two-views restore
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle file-and-draft quit
+Testing app lifecycle file-and-draft restore
+PASS: Relaunch with file-backed edits and a draft, original disk bytes preserved
+PASS: real application quit and relaunch with unsaved text
+Testing app lifecycle basic quit
+Testing app lifecycle basic restore
+PASS: real application quit and relaunch with unsaved text

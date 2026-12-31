@@ -1,0 +1,71 @@
+Dialog ID,Reference title,Reference controls,Preferences.plist metadata,Rendered Windows comparison
+139,Selected Tab,3,Outside this resource table,Not run
+1600,Replace,56,"IDs, roles, labels and bounds match",Not run
+1670,Search results,1,"IDs, roles, labels and bounds match",Not run
+1680,,10,"IDs, roles, labels and bounds match",Not run
+1700,,9,Outside this resource table,Not run
+1710,Find in search results,12,"IDs, roles, labels and bounds match",Not run
+1750,Debug Info,4,"IDs, roles, labels and bounds match",Not run
+1755,Command Line Arguments,2,"IDs, roles, labels and bounds match",Not run
+1760,Save,6,Outside this resource table,Not run
+1765,Save,4,Outside this resource table,Not run
+1770,Notepad++ session loading,6,Outside this resource table,Not run
+1900,Run...,7,Outside this resource table,Not run
+1920,Generate MD5 digest from files,5,Outside this resource table,Not run
+1930,Generate MD5 digest,5,Outside this resource table,Not run
+2000,Go To...,10,"IDs, roles, labels and bounds match",Not run
+20000,User Defined Language v2.1,14,Outside this resource table,Not run
+2020,Column / Multi-Selection Editor,21,"IDs, roles, labels and bounds match",Not run
+2100,,2,Outside this resource table,Not run
+21000,,29,Outside this resource table,Not run
+2200,Style Configurator,43,"IDs, roles, labels and bounds match",Not run
+22000,,32,Outside this resource table,Not run
+23000,,39,Outside this resource table,Not run
+24000,,70,Outside this resource table,Not run
+2410,,1,Outside this resource table,Not run
+2450,,0,Outside this resource table,Not run
+25000,Styler Dialog,36,Outside this resource table,Not run
+2600,Shortcut mapper,9,Outside this resource table,Not run
+26000,,4,Outside this resource table,Not run
+2700,ASCII Codes Insertion Panel,0,Outside this resource table,Not run
+2800,Clipboard History,0,Outside this resource table,Not run
+2900,Find Characters in Range...,12,"IDs, roles, labels and bounds match",Not run
+3000,Document List,0,Outside this resource table,Not run
+3100,Project,0,Outside this resource table,Not run
+3200,Change file full path name,3,Outside this resource table,Not run
+3300,Document Map,0,Outside this resource table,Not run
+3320,,1,Outside this resource table,Not run
+3321,,1,Outside this resource table,Not run
+3400,Function List,0,Outside this resource table,Not run
+3500,File Browser,0,Outside this resource table,Not run
+3600,,0,Outside this resource table,Not run
+4000,,9,Outside this resource table,Not run
+5000,Shortcut,12,"IDs, roles, labels and bounds match",Not run
+5001,Shortcut,16,Outside this resource table,Not run
+5500,Plugins Admin,13,Outside this resource table,Not run
+6000,Preferences,2,"IDs, roles, labels and bounds match",Not run
+6010,,22,"IDs, roles, labels and bounds match",Not run
+6040,,19,"IDs, roles, labels and bounds match",Not run
+6100,,12,"IDs, roles, labels and bounds match",Not run
+6150,,22,Outside this resource table,Not run
+6200,,27,"IDs, roles, labels and bounds match",Not run
+6250,,14,Outside this resource table,Not run
+6260,,12,"IDs, roles, labels and bounds match",Not run
+6270,,8,"IDs, roles, labels and bounds match",Not run
+6290,,32,"IDs, roles, labels and bounds match",Not run
+6300,,25,"IDs, roles, labels and bounds match",Not run
+6400,,18,"IDs, roles, labels and bounds match",Not run
+6450,,7,Outside this resource table,Not run
+6460,,12,Outside this resource table,Not run
+6500,,9,Outside this resource table,Not run
+6520,,18,Outside this resource table,Not run
+6550,,14,"IDs, roles, labels and bounds match",Not run
+6600,,44,Outside this resource table,Not run
+6800,,18,"IDs, roles, labels and bounds match",Not run
+6850,,35,"IDs, roles, labels and bounds match",Not run
+6900,,14,"IDs, roles, labels and bounds match",Not run
+7000,Windows,6,"IDs, roles, labels and bounds match",Not run
+7100,,25,Outside this resource table,Not run
+7140,,12,Outside this resource table,Not run
+7160,,14,Outside this resource table,Not run
+8000,Run a Macro Multiple Times,8,"IDs, roles, labels and bounds match",Not run

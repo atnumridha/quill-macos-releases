@@ -1,5 +1,19 @@
 # Quill changelog
 
+## 1.5.0-rc.18 · Development candidate
+
+- Restricted status bar painting to its own bounds and added rendered C++ and XML checks to catch obscured editor content.
+
+- Restored the Debug Info and Command Line Arguments panels with selectable text and a clipboard action for diagnostics. Added a release audit for command routing and dialog resources.
+
+- Added Run a Macro Multiple Times and Shortcut dialogs, shared recordings across tabs, recorded cursor movement, grouped undo, saved shortcuts and repeat-until-end playback.
+
+- Restored Window → Windows with the active pane’s document list, right-side actions, copy commands and keyboard navigation. Aligned its sorting with all ten Window menu sorts, including language type and content length in bytes.
+
+- Replaced the Column Editor prompt with the 21-control Column / Multi-Selection Editor. Added number sequences, text insertion through the final line, virtual padding, one-step undo, Option-drag and Option+Shift+arrow selection.
+
+- Updated the status bar with 94 verified language descriptions, original field widths at normal window sizes, grouped counts and column selection dimensions. View → Summary includes file metadata, word counts, selection details and document length in bytes.
+
 ## 1.5.0-rc.17 · Development candidate
 
 - Enabled Smart Highlighting and matching tags in Preferences. Added visible matches across split panes, optional Find settings, tag attributes, comment and embedded-code highlighting, four-column tab stops and dotted indentation guides.

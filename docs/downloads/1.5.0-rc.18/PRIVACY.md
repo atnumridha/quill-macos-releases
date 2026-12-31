@@ -1,0 +1,29 @@
+# Privacy
+
+Quill edits local files. The editor has no analytics, advertising SDK, sign-in requirement, or automatic license checks. Changes to settings are stored through macOS preferences. macOS may maintain recent documents, saved state, and diagnostic reports. Clipboard commands use the system clipboard. Saved macros can include text you typed.
+
+The current macro remains in memory across tabs. Saving a macro stores its name, optional shortcut, recorded text and navigation steps in macOS preferences. Do not record secrets. Modify Shortcut/Delete Macro removes a saved entry. Starting a new recording clears the current in-memory steps.
+
+Column Editor saves numeric settings locally in macOS preferences. Its text input stays in memory for the app session. Once inserted, the text is part of the document and follows the normal save and recovery settings.
+
+Workspace roots, project file paths, virtual folder names and a local copy of each project tree, including unsaved project edits, are kept in macOS preferences. Workspace XML contains file references and may include absolute paths. Check these paths before sharing a workspace. To clear a project tree, choose New Workspace in that panel. Remove All clears the Folder as Workspace list.
+
+JSON Tools stores up to 16 recent RemesPath queries locally in `~/Library/Application Support/Quill/JsonTools/recentRemesPathQueries.json5` on quit or when you open query history. Queries can contain literal values from your data. To remove the history, quit Quill and delete this file.
+
+Get JSON from files and APIs reads matching files in the chosen directory. Send API requests makes HTTP GET requests to the entered URLs with an ephemeral session. It sends no editor text or local files. The URL, including any query parameters, is visible to the destination. Prefer HTTPS and avoid entering secrets. Quill stores up to ten recent directories and ten successful URLs without query strings or fragments in local preferences. Results and error tabs contain full source paths and URLs and are subject to draft recovery.
+
+JSON schema validation reads local files selected in the picker or listed in ~/Library/Application Support/Quill/JsonTools/schemasToFnamePatterns.json. That file can contain private paths and filename patterns. Remove a mapping to disable that automatic validation rule. Quill sends document text to its bundled JSON helper through local pipes. The helper does not retrieve remote schema references.
+
+XML validation and transformation read the local files you select. Quill passes the document and inputs to its bundled Swift helper through local pipes. The helper denies external loads and disables stylesheet file and network access. The schema path is remembered for the open document only.
+
+Update Quill contacts the project’s public GitHub Pages site only on request. The check sends no document text, paths or installed version. A custom proxy host and port are stored in local preferences until cleared. View Releases opens the site in your browser. PowerShell passes the saved file’s parent directory to Terminal using a local Apple event. The directory can be visible in shell history.
+
+Search on Internet sends the selected words to the chosen search provider when invoked. Browser, help, and launch commands can open external applications. Search in Files reads matching local files, including files in folders managed by your sync provider.
+
+The native extension loader runs imported code inside the app with your user permissions. Only import trusted bundles. Third-party extensions and external applications may handle information under their own policies. The XML formatter rejects DOCTYPE declarations and disables external entity resolution.
+
+## Session recovery
+
+By default, Quill remembers open paths, tab state, selections and unsaved text in a local, unencrypted file at `~/Library/Application Support/Quill/backup/session.plist`. It checks for changes every seven seconds. Quitting with session snapshots enabled can leave edits in this file without saving them to the original documents. Save important work explicitly. Only one running instance can own recovery at a time.
+
+In Preferences → Backup, turn off session snapshots to remove draft text from the current recovery file or turn off session memory to remove the entire recovery file. These actions leave open documents in memory. Backup on save is off by default. If enabled, it writes separate .bak files that remain until you remove them. Exported session XML includes file paths and view state and excludes draft content.

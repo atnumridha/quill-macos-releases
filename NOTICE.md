@@ -6,6 +6,16 @@ Quill is an independent macOS editor by the Quill contributors. This distributio
 
 Notepad++ 8.9.9.1 is copyright Don HO and contributors. The project retains its original notice in NotepadPlusPlus-LICENSE.txt. Upstream source is available at https://github.com/notepad-plus-plus/notepad-plus-plus/tree/v8.9.9.1. This release adapts menu and dialog resources, shortcut tables, icons, language configuration and completion data for an independent AppKit interface. These adaptations were prepared on 2026-12-31. The included property lists and icon files are the editable data used by this build.
 
+The Debug Info and Command Line Arguments panels adapt the layouts of Notepad++ dialogs 1750 and 1755. Quill supplies its own macOS-specific instructions and diagnostics.
+
+The native macro dialogs use the binspec layouts for dialogs 5000 and 8000. The recording state, repeat options and progress checks are adapted from Notepad++ RunMacroDlg.cpp, NppCommands.cpp, NppBigSwitch.cpp and Notepad_plus.cpp under GPLv3.
+
+Window → Windows uses dialog 7000 from the binspec export. The layout, document sorting and selection behavior are adapted from Notepad++ WindowsDlg.cpp and WindowsDlg.rc under GPLv3.
+
+The Column / Multi-Selection Editor uses the layout recovered from dialog 2020 by binspec. Its behavior is adapted from Notepad++ columnEditor.cpp, ScintillaEditView.cpp and NppCommands.cpp under GPLv3.
+
+StatusLabels.plist contains language descriptions from Notepad++ 8.9.9.1. The generator checks the language table against the extracted editor and its binspec export. Status and Summary behavior is adapted from Notepad_plus.cpp, NppCommands.cpp and ScintillaEditView.cpp under GPLv3.
+
 The default editor and tab context menus are derived from the UTF-8 XML embedded in Notepad++ 8.9.9.1 and its tabContextMenu_example.xml. The recovery script retains the active item definitions and omits comments. Quill adapts the platform-specific labels when displaying those menus.
 
 The reference installer has SHA-256 ce3267f5c4e7e42f847e00f4b20234da6150647203033cdde34a69593efc3152. The release includes neither the Windows editor nor its DLLs. OriginalPlugins.json records versioned references to the optional XML Tools, JSON Tools and JSON Viewer packages. Their names identify the features being compared. The implementations in Plugins are written in Swift. JSON Viewer commands share the JSON Tools bundle. Quill has no affiliation with or endorsement from Notepad++ or the plugin maintainers.

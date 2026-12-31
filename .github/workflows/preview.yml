@@ -1,0 +1,46 @@
+name: Publish tagged developer preview
+on:
+  push:
+    tags:
+      - 'v*.*.*-rc.*'
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.repository == 'atnumridha/quill-macos-releases'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Verify the tagged build and matching source
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+-rc\.[0-9]+$ ]]
+          version=${GITHUB_REF_NAME#v}
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GITHUB_REPOSITORY.git" site
+          test "$(git -C site rev-parse HEAD)" = "$GITHUB_SHA"
+          cd "site/docs/downloads/$version"
+          sha256sum --strict -c SHA256SUMS
+          for asset in "Quill-$version-macOS-arm64-local.zip" "Quill-$version-source.zip" LICENSE NOTICE.md build.json; do
+            test -s "$asset"
+            grep -Fqx "$(sha256sum "$asset")" SHA256SUMS
+          done
+          jq -e --arg v "$version" '.version == $v and .referenceAudits == true and .architecture == "arm64"' build.json
+          test "$(unzip -z "Quill-$version-source.zip" | tail -1)" = "$(jq -r .commit build.json)"
+          test "$(unzip -p "Quill-$version-source.zip" Quill/VERSION)" = "$version"
+          test -s PREVIEW.md
+      - name: Create prerelease with the verified files
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=${GITHUB_REF_NAME#v}
+          cd "site/docs/downloads/$version"
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --prerelease --latest=false --title "Quill $version for Apple silicon" \
+            --notes-file PREVIEW.md "Quill-$version-macOS-arm64-local.zip" "Quill-$version-source.zip" \
+            SHA256SUMS build.json LICENSE *-LICENSE.txt NOTICE.md PRIVACY.md CHANGELOG.md PREVIEW.md \
+            Quill-tests.txt Plugin-verification.txt Quill-command-coverage.csv Quill-dialog-coverage.csv
