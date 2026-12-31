@@ -30,6 +30,10 @@ Search on Internet sends the selected words to the chosen search provider when i
 
 The native extension loader runs imported code inside the app with your user permissions. Only import trusted bundles. Third-party extensions and external applications may handle information under their own policies. The XML formatter rejects DOCTYPE declarations and disables external entity resolution.
 
+Clipboard History keeps recent text copied or cut in Quill in memory. Quill saves panel visibility and plugin panel names in local preferences. Secondary processes share these settings but receive no clipboard history. When you enable automatic saving for loaded sessions, Quill updates the selected XML file with saved-file paths, view settings and tab positions on quit. User-defined languages are saved as XML under the Quill application support folder.
+
+When you confirm a file association change, Quill asks macOS to set the default application for the file type. Quill stores the previous application path and custom extensions in local preferences. Network session choices and trusted server names are also local. Quill consults the mounted-volume list to translate supported network paths. Opening a file on an existing share can cause network activity. Reset session network choices in Preferences → MISC.
+
 ## Session recovery
 
 By default, Quill remembers open paths, tab state, selections and unsaved text in a local, unencrypted file at `~/Library/Application Support/Quill/backup/session.plist`. It checks for changes every seven seconds. Quitting with session snapshots enabled can leave edits in this file without saving them to the original documents. Save important work explicitly. Only one running instance can own recovery at a time.

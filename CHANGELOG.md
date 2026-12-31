@@ -1,5 +1,21 @@
 # Quill changelog
 
+## 1.5.0-rc.21 · Development candidate
+
+- Matched the editor’s separate line number, bookmark, change history and fold margins to the upstream widths. Added visible-line sizing, saved-line markers, tree connectors, recursive fold gestures and the original bookmark artwork.
+
+- Restored Notepad++ close, pin and monitoring artwork in the tab bar. Inactive tabs highlight on hover, split panes show distinct focus stripes, and pinning a background tab updates the strip without switching files.
+
+- Added macOS file associations, previous-app restoration and a session warning with per-server choices for mounted network files.
+
+- Restored the editor layout after Post-It, Full Screen and Distraction Free Mode. Added the separate restore button, adjustable margins, Document Map keyboard scrolling and dock close gestures.
+- Preserved folder hierarchy when importing project directories. Added the project path editor, keyboard commands and panel-specific Find in Projects.
+
+- Added the user-defined language editor, UDL 2.1 XML import and export, custom syntax rules and folding.
+- Added Multi-Instance & Date preferences, launch flags, dedicated session saving and per-panel visibility settings.
+- Added a dockable Character Panel and Clipboard History. Date insertion now follows the saved order and custom format.
+- Added a Quill About dialog with the bundled license and expanded command-line help.
+
 ## 1.5.0-rc.20 · Development candidate
 
 - Added Light mode, Dark mode and Follow macOS. Switch between seven dark tones or customize twelve interface colors. Each mode remembers its editor theme and icon choices.

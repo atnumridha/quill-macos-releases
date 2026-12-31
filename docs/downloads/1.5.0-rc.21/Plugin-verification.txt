@@ -1,0 +1,59 @@
+Quill 1.5.0-rc.21 native plugin test highlights
+
+Selected functionality has been ported to Swift. Original Windows DLLs cannot run in Quill. These tests use reference fixtures and native UI interactions. The 466 comparisons cover the main JsonTools 8.6 query table. The 67 cases cover CSV conversion. Network tests use a loopback server.
+
+PASS: UDL dialogs, XML, keywords, comments, delimiter, numeric styles, folding, menu, detection, sessions, docking and relaunch
+PASS: Session loading warning, mounted share resolution, four responses, reset, partial XML protection and offline share handling
+PASS: XML sessions, CRLF and Unicode selections, backups, recovery, lock, conflicts and opt-out
+PASS: Plugins Admin catalog, five tabs, search, independent JSON menus, registration, activation and local updates
+PASS: 40 editor and 39 tab entries, styles, pinning, movement, colors, read-only, Copy link, MIME Tools and custom XML
+PASS: smart selection, Find options, split views, XML and HTML tags, attributes, embedded code and background edits
+PASS: Dual-view Document List, recovery, XML import and export, UTF-16 clone selections
+PASS: XML attributes, comments, auto-close, JSON Lines, precision, paths and string conversion
+PASS: JSON Viewer tree, navigation, refresh, settings, strict isolation and formatting
+PASS: Notepad++ workspace XML import, virtual edits, reordering, Save a Copy As, relative paths and recovery
+PASS: XML XPath dialog, Unicode, namespace bindings, scalar and node results, jump, copy and clear
+PASS: XML XSD dialog, local schema hint, save-time validation, two schema diagnostics, source lines and error navigation
+PASS: XML XSLT settings, parameters, both input orders, new tab, external read rejection
+PASS: JSON schema validation, automatic path mapping, UTF-8 diagnostics, navigation, export, refresh and syntax errors
+PASS: JSON schema inference, random examples, impossible constraints, YAML and embedded JSON selections
+PASS: RemesPath filters, projections, source spans, tabs, CSV, errors, refresh and JSON Lines
+PASS: JSON find and replace, root, keys, values, regex, math, undo, stale queries and JSON Lines
+PASS: JSON Tools settings, formatting, paths, comment retention, schema limit, generation and JSON Lines
+PASS: JSON toolbar buttons, ordering, visibility, tree icons, default shortcuts and viewer collisions
+PASS: JSON Sort arrays, caret path, five modes, query example, multiple arrays, undo, atomic failure, selection and tab safety
+PASS: INI tree, queries, multiline navigation, assignment, undo, validation and 16-entry history tab
+PASS: Regex search to JSON, original capture example, numeric columns, CSV modes, Unicode offsets, mutation and undo
+PASS: two-phase progress on 64 JSON files over 8 MB
+PASS: JSON source dialog, folder search, local HTTP fixtures, error and result tabs, prune, history and cancellation
+PASS JSON Tools format, compact, check, navigate, malformed and Unicode input
+PASS XML Tools format, compact, check, navigate, malformed and Unicode input
+PASS extensions round trip + strict rejection testfiles/big_random.json
+PASS round trip testfiles/random_tweet.json
+PASS malformed rejection testfiles/small/ANSI bad json.json
+PASS malformed rejection testfiles/small/bad_json.json
+PASS round trip testfiles/small/baseball2.json
+PASS extensions round trip + strict rejection testfiles/small/example_ini.json
+PASS round trip testfiles/small/kitchen_sink_example.json
+PASS round trip testfiles/small/kitchen_sink_schema.json
+PASS round trip testfiles/small/recursive_foo_schema.json
+PASS round trip testfiles/small/silly_example_json_csvlint.json
+PASS round trip testfiles/small/subsmall/google indent style example.json
+PASS extensions round trip + strict rejection testfiles/small/subsmall/more_simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/simple_json_with_unicode.json
+PASS round trip testfiles/small/subsmall/sort form example.json
+PASS round trip testfiles/small/subsmall/weird_keys.json
+PASS round trip testfiles/tweet_schema.json
+PASS: startup honors disabled plugins, removed plugins, JSON Viewer shortcuts and shared formatting engine
+PASS: two NSWorkspace launches, separate processes, one editor window per process, two tabs and persistent XML session on quit
+PASS: seven upstream JsonGrepper file pattern scenarios with the v8.6 archive and Foundation JSON5 comparison
+PASS: loopback HTTP requests, Accept header, success and HTTP 404
+PASS: right-click tracking for editor and tab, selected text and settings XML tab
+PASS: live AppKit remapping for Select All, SCI_CHARRIGHT and JSON Tools
+JsonTools v8.6 171 validation cases, 10 inferred schemas, 0 failures
+67 cases, 0 failures
+{'total': 466, 'compared': 466, 'passed': 466, 'excluded': 0}
+assignment 10 of 10
+rejection 6 of 6
+complex 21 of 21
+PASS xml 50 0 []

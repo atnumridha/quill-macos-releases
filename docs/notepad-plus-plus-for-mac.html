@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moving from Notepad++ to Quill on Mac | Tabs, shortcuts and plugins</title>
+<title>Notepad++ for Mac alternative | Quill tabs, languages and plugins</title>
 <meta name="description" content="A practical guide to Quill for Notepad++ users on Apple silicon. Open files in tabs, map Ctrl and Alt shortcuts and check XML and JSON plugin compatibility.">
 <link rel="canonical" href="https://atnumridha.github.io/quill-macos-releases/notepad-plus-plus-for-mac.html">
 <link rel="icon" href="images/quill.png">
-<link rel="stylesheet" href="quill.css?v=20">
+<link rel="stylesheet" href="quill.css?v=21">
 </head>
 <body>
 <header><a class="brand" href="./"><img src="images/quill.png" width="51" height="51" alt="">Quill</a>
@@ -18,9 +18,10 @@
 <p>Quill is an independent text editor for Apple silicon Macs running macOS 13 or later. It runs natively and uses the Notepad++ 8.9.9.1 menus and keyboard layout as a reference. Some commands and plugin features still differ.</p>
 <p>Start with a copy of a file. The current preview is ad hoc signed and lacks Apple notarization. macOS may block it. Keep your security settings enabled.</p>
 </div>
-<section class="sheet">
+<section class="sheet" id="tabs">
 <h2>Open files in tabs</h2>
 <div><p>Choose File → Open and select multiple files, or drop files onto the editor. Each file opens in a tab in the same window. Opening a file that is already there selects its tab. Use <strong>+</strong> for a blank tab.</p>
+<p>By default, files opened from Finder share one window. If Finder opens separate instances, choose Settings → Preferences → Multi-Instance &amp; Date → Default, then restart Quill. To keep a project separate, choose Open session in a new instance and use File → Load Session while you have a document open.</p>
 <p>Use Control+Tab to switch documents. To choose from a long list, open Window → Windows. In a split view, the list follows the active pane.</p>
 <p>When you close several edited files, <strong>Yes to all</strong> saves the remaining edits. <strong>No to all</strong> discards the remaining edits. Cancel keeps the batch open. An earlier save still changes the file on disk.</p></div>
 </section>
@@ -42,6 +43,18 @@
 <p>Open Settings → Preferences → Editing 2 to turn multi-editing on or off. Control-double-click inside a pair of parentheses to select the enclosed text. You can choose another pair under Delimiter.</p>
 <p>For Python, SQL and other languages with different indentation rules, open Preferences → Indentation. Choose the language before changing its tab width or switching to spaces.</p></div>
 </section>
+<section class="sheet" id="languages">
+<h2>Import a Notepad++ user-defined language</h2>
+<div><p>Open Language → User Defined Language → Define your language. Choose Import and select your UDL 2.1 XML file. Select the imported language in the Language menu to apply it to the current tab. Test a copy of your document first. Quill uses its own Swift tokenizer, so highlighting can differ.</p>
+<a href="images/language.png"><img loading="lazy" src="images/language.png" alt="User language editor with opening and closing braces entered on the Folder and Default tab"></a>
+<p>To create a language, choose Create new and give it a name. In Ext., enter extensions separated by spaces without leading dots. Add keywords under Keywords Lists and set their colors in Styler. Use Export to keep a copy of the definition.</p></div>
+</section>
+<section class="sheet" id="margins">
+<h2>Fold code and track changes</h2>
+<div><p>Click the minus sign beside a block of code to collapse it. Hold Control as you click to include the nested blocks. Shift-click to expand them all. A click in the bookmark column places a blue marker beside the line.</p>
+<a href="images/margins.png"><img loading="lazy" src="images/margins.png" alt="Python code with a blue bookmark, an orange edit marker and nested fold controls"></a>
+<p>The default theme marks modified lines in orange and saved changes in green. Open Settings → Preferences → Margins/Border/Edge to hide individual columns or set line numbers to a constant width.</p></div>
+</section>
 <section class="sheet" id="appearance">
 <h2>Use Dark Mode on Mac</h2>
 <div><p>In Settings → Preferences → Dark Mode, choose Follow macOS to use your system appearance. You can also keep Quill dark when the rest of your Mac is light.</p>
@@ -59,7 +72,7 @@
 <a href="images/plugins.png"><img loading="lazy" src="images/plugins.png" alt="Installed tab in Plugins Admin with JSON Tools selected and its Windows reference version shown"></a>
 <dl>
 <dt>XML Tools</dt><dd>Format XML, evaluate XPath or validate against a local schema.</dd>
-<dt>JSON Tools</dt><dd>Pretty print, compress, sort arrays and query a tree. RemesPath assignments can change your document.</dd>
+<dt>JSON Tools</dt><dd>Choose Open JSON tree viewer for a JSON array of inventory items. Enter <code>@[:][@.stock &gt; 0].name</code> and select Submit query to list the names of items in stock. Click a result to jump to its source. RemesPath assignments change your document.</dd>
 <dt>JSON Viewer</dt><dd>Browse a tree, format or compress JSON. Viewer and Tools share a Swift engine. Their menus can be turned on and off separately.</dd>
 <dt>MIME Tools, NppConverter and NppExport</dt><dd>Encode text, convert hexadecimal values or export highlighted text.</dd>
 </dl>

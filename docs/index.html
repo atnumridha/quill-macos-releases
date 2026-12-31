@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quill for Mac — A native Notepad++ alternative for macOS</title>
-<meta name="description" content="Explore Quill, an independent native Mac text editor with Notepad++-style tabs, search in files, 23 themes, XML and JSON tools. See screenshots and get the Swift source.">
+<meta name="description" content="Explore Quill, an independent native Mac text editor with Notepad++-style tabs, search in files, 23 themes, XML and JSON tools. Download the Apple silicon preview and its matching Swift source.">
 <link rel="canonical" href="https://atnumridha.github.io/quill-macos-releases/">
 <link rel="icon" href="images/quill.png">
 <meta property="og:title" content="Quill for Mac">
@@ -13,9 +13,9 @@
 <meta property="og:url" content="https://atnumridha.github.io/quill-macos-releases/">
 <meta property="og:image" content="https://atnumridha.github.io/quill-macos-releases/images/editor.png">
 <meta name="theme-color" content="#123c38">
-<link rel="stylesheet" href="quill.css?v=20">
+<link rel="stylesheet" href="quill.css?v=21">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Quill for Mac","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 13 or later on Apple silicon","softwareVersion":"1.5.0-rc.20","url":"https://atnumridha.github.io/quill-macos-releases/","description":"Independent native macOS text and code editor with tabs, search, syntax highlighting and structured data tools.","screenshot":"https://atnumridha.github.io/quill-macos-releases/images/editor.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","downloadUrl":"https://atnumridha.github.io/quill-macos-releases/downloads/1.5.0-rc.20/Quill-1.5.0-rc.20-macOS-arm64-local.zip","releaseNotes":"https://atnumridha.github.io/quill-macos-releases/downloads/1.5.0-rc.20/CHANGELOG.md","softwareRequirements":"Apple silicon","featureList":["Tabbed editing","Shortcut Mapper","Plugins Admin","XML Tools","JSON Tools","Macro recording","Multi-editing","Dark Mode","Printing"]}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Quill for Mac","applicationCategory":"DeveloperApplication","operatingSystem":"macOS 13 or later on Apple silicon","softwareVersion":"1.5.0-rc.21","url":"https://atnumridha.github.io/quill-macos-releases/","description":"Independent native macOS text and code editor with tabs, search, syntax highlighting and structured data tools.","screenshot":"https://atnumridha.github.io/quill-macos-releases/images/editor.png","license":"https://www.gnu.org/licenses/gpl-3.0.html","downloadUrl":"https://atnumridha.github.io/quill-macos-releases/downloads/1.5.0-rc.21/Quill-1.5.0-rc.21-macOS-arm64-local.zip","releaseNotes":"https://atnumridha.github.io/quill-macos-releases/downloads/1.5.0-rc.21/CHANGELOG.md","softwareRequirements":"Apple silicon","featureList":["Tabbed editing","Shortcut Mapper","Plugins Admin","XML Tools","JSON Tools","Macro recording","Multi-editing","Dark Mode","Printing","User-defined languages","Code folding","Separate sessions"]}
 </script>
 </head>
 <body>
@@ -41,28 +41,28 @@
 <h2>Looking for <br>Notepad++ for Mac?</h2>
 <div>
 <p>Quill is an independent alternative for Mac. The original Windows application and its DLL plugins use a different runtime. <a href="notepad-plus-plus-for-mac.html">See how tabs, keyboard shortcuts and plugins work on Mac</a>.</p>
-<details open><summary>What carries over?</summary><p>The toolbar order, document tabs, shortcuts and color schemes draw on Notepad++ 8.9.9.1. Open several files in one window and use Control+Tab to move between them. Use the + button for a blank document.</p></details>
+<details open><summary>What carries over?</summary><p>The toolbar order, document tabs, shortcuts and color schemes draw on Notepad++ 8.9.9.1. Open several files in one window and use Control+Tab to move between them. Use the + button for a blank document. <a href="notepad-plus-plus-for-mac.html#tabs">See how tabs and sessions work</a>.</p></details>
 <details><summary>How do macros work?</summary><p>Choose Macro → Start Recording, type a prefix and move to the start of the next line. Stop recording, then choose Run a Macro Multiple Times. You can play it on another tab and undo all repetitions together. Quill captures text and navigation. Search, plugin and multi-document workflows are still incomplete.</p></details>
 <details><summary>Which plugins can I use?</summary><p>Native Swift tools cover selected XML Tools, JSON Tools, JSON Viewer, MIME Tools, NppConverter and NppExport commands. Validate XML against a local schema or run an XPath query. Open JSON Tools to sort arrays, query INI files, extract regex matches or turn CSV rows into JSON. Quill stores up to 16 recent queries locally. RemesPath assignments change the active document. Review queries before running them. Open Plugins Admin to manage the six native interfaces. Windows plugin DLLs cannot run in Quill.</p></details>
-<details><summary>How close is the preview?</summary><p>The current build resolves 481 of 481 reference menu commands to Mac handlers. That count measures routing. The <a href="downloads/1.5.0-rc.20/Quill-dialog-coverage.csv">dialog audit</a> checks 677 control definitions in 45 of 70 reference dialogs. It lists the other 25 separately. Live Windows comparisons and full interface parity are still outstanding. <a href="downloads/1.5.0-rc.20/Quill-command-coverage.csv">Read the command audit</a> or <a href="downloads/1.5.0-rc.20/Quill-tests.txt">review the test results</a>. The <a href="downloads/1.5.0-rc.20/Plugin-verification.txt">plugin report</a> covers all 466 examples from the main JsonTools v8.6 query table and explains the scope of the tests.</p></details>
+<details><summary>How close is the preview?</summary><p>The current build resolves 481 of 481 reference menu commands to Mac handlers. That count measures routing. The <a href="downloads/1.5.0-rc.21/Quill-dialog-coverage.csv">dialog audit</a> checks 956 static control definitions across all 70 reference dialog templates. Nine templates contain no static controls. These counts do not measure the appearance or operation of the dialogs. Live Windows comparisons and full interface parity are still outstanding. <a href="downloads/1.5.0-rc.21/Quill-command-coverage.csv">Read the command audit</a> or <a href="downloads/1.5.0-rc.21/Quill-tests.txt">review the test results</a>. The <a href="downloads/1.5.0-rc.21/Plugin-verification.txt">plugin report</a> covers all 466 examples from the main JsonTools v8.6 query table and explains the scope of the tests.</p></details>
 </div>
 </section>
 <section class="sheet" id="release">
 <h2>Get the preview</h2>
 <div>
-<h3>Quill 1.5.0-rc.20</h3>
-<p>Follow your Mac’s appearance, edit several selections at once and set indentation by language. This preview also adds recent file history, configurable large-file restrictions and print settings.</p>
-<p><a href="downloads/1.5.0-rc.20/CHANGELOG.md">What changed in this preview</a></p>
+<h3>Quill 1.5.0-rc.21</h3>
+<p>Define syntax highlighting for your own file types, fold nested blocks and track edits in the margin. Open files in tabs by default or keep separate projects in independent sessions. <a href="notepad-plus-plus-for-mac.html#languages">Try the new language editor</a>.</p>
+<p><a href="downloads/1.5.0-rc.21/CHANGELOG.md">What changed in this preview</a></p>
 <p><strong>Developer preview for Apple silicon, macOS 13 and later.</strong> This experimental build has an ad hoc signature. It lacks Apple Developer ID signing and notarization, so macOS may block it. Use copies of your files for testing. Keep macOS security protections enabled. The stable release is pending.</p>
-<p>Quill saves unsaved text locally by default. Read the <a href="downloads/1.5.0-rc.20/PRIVACY.md">recovery and privacy notes</a> before testing with sensitive files.</p>
-<p><a class="primary" href="downloads/1.5.0-rc.20/Quill-1.5.0-rc.20-macOS-arm64-local.zip" download>Download Mac developer preview</a></p>
+<p>Quill saves unsaved text locally by default. Read the <a href="downloads/1.5.0-rc.21/PRIVACY.md">recovery and privacy notes</a> before testing with sensitive files.</p>
+<p><a class="primary" href="downloads/1.5.0-rc.21/Quill-1.5.0-rc.21-macOS-arm64-local.zip" download>Download Mac developer preview</a></p>
 <p>To build the matching source, use Python 3.10 or later and the Apple Swift toolchain. The README includes setup and test instructions.</p>
-<a class="primary" href="downloads/1.5.0-rc.20/Quill-1.5.0-rc.20-source.zip" download>Download Swift source</a>
-<p class="minor"><a href="downloads/1.5.0-rc.20/SHA256SUMS">SHA-256 checksums</a> &nbsp; <a href="downloads/1.5.0-rc.20/build.json">Build information</a> &nbsp; <a href="https://github.com/atnumridha/quill-macos-releases">GitHub project</a> &nbsp; <a href="https://github.com/atnumridha/quill-macos-releases/releases/tag/v1.5.0-rc.20">Release assets</a></p>
+<a class="primary" href="downloads/1.5.0-rc.21/Quill-1.5.0-rc.21-source.zip" download>Download Swift source</a>
+<p class="minor"><a href="downloads/1.5.0-rc.21/SHA256SUMS">SHA-256 checksums</a> &nbsp; <a href="downloads/1.5.0-rc.21/build.json">Build information</a> &nbsp; <a href="https://github.com/atnumridha/quill-macos-releases">GitHub project</a> &nbsp; <a href="https://github.com/atnumridha/quill-macos-releases/releases/tag/v1.5.0-rc.21">Release assets</a></p>
 </div>
 </section>
 </main>
-<footer><div>Quill is independent of the Notepad++ project.</div><nav aria-label="Legal"><a href="downloads/1.5.0-rc.20/PRIVACY.md">Privacy</a><a href="downloads/1.5.0-rc.20/NOTICE.md">Notices</a><a href="downloads/1.5.0-rc.20/LICENSE">GPLv3</a></nav></footer>
-<script src="gallery.js?v=20"></script>
+<footer><div>Quill is independent of the Notepad++ project.</div><nav aria-label="Legal"><a href="downloads/1.5.0-rc.21/PRIVACY.md">Privacy</a><a href="downloads/1.5.0-rc.21/NOTICE.md">Notices</a><a href="downloads/1.5.0-rc.21/LICENSE">GPLv3</a></nav></footer>
+<script src="gallery.js?v=21"></script>
 </body>
 </html>
