@@ -1,5 +1,19 @@
 # Quill changelog
 
+## 1.5.0-rc.17 · Development candidate
+
+- Enabled Smart Highlighting and matching tags in Preferences. Added visible matches across split panes, optional Find settings, tag attributes, comment and embedded-code highlighting, four-column tab stops and dotted indentation guides.
+
+- Added the Ctrl-Tab Document Switcher, most-recently-used order, right-button scrolling and optional tab and Document Map previews. Restored the Highlighting, Cloud & Link and MISC. preference layouts, with unavailable controls disabled. Added filename-only titles, editor beep muting and Save All confirmation.
+
+- Restored the Notepad++ editor and tab context menus, XML customization, Shift-F10, link copying and native plugin shortcuts in the popup. Token styles honor the case and whole-word preferences and accumulate until cleared. Moving to the beginning or end now respects pinned tabs.
+
+- Restored the four omitted command IDs from the Notepad++ 8.9.9.1 installer. Quill uses Safari for the fourth browser, PowerShell 7 through Terminal when installed, a manual Quill release check and a proxy setting for that check. All 481 menu IDs are represented. Windows behavior has not been verified command by command.
+
+- Added the toolbar overflow menu, 32-point large icons and scroll arrows for horizontal and vertical tabs. Shift-scrolling now respects the tab drag lock.
+
+- Added Get JSON from files and APIs, with recursive file patterns, HTTP GET requests, error reports, results in a new tab, tree queries and cancellation. Recent directories and eligible URLs are stored locally.
+
 ## 1.5.0-rc.16 · Development candidate
 
 - Added Regex search to JSON, REGEX tree input, optional comma and tab detection, three CSV header modes and source navigation for capture groups and quoted fields. The editor now exposes 23 of the 29 JSON Tools settings.

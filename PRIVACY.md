@@ -6,9 +6,13 @@ Workspace roots, project file paths, virtual folder names and a local copy of ea
 
 JSON Tools stores up to 16 recent RemesPath queries locally in `~/Library/Application Support/Quill/JsonTools/recentRemesPathQueries.json5` on quit or when you open query history. Queries can contain literal values from your data. To remove the history, quit Quill and delete this file.
 
+Get JSON from files and APIs reads matching files in the chosen directory. Send API requests makes HTTP GET requests to the entered URLs with an ephemeral session. It sends no editor text or local files. The URL, including any query parameters, is visible to the destination. Prefer HTTPS and avoid entering secrets. Quill stores up to ten recent directories and ten successful URLs without query strings or fragments in local preferences. Results and error tabs contain full source paths and URLs and are subject to draft recovery.
+
 JSON schema validation reads local files selected in the picker or listed in ~/Library/Application Support/Quill/JsonTools/schemasToFnamePatterns.json. That file can contain private paths and filename patterns. Remove a mapping to disable that automatic validation rule. Quill sends document text to its bundled JSON helper through local pipes. The helper does not retrieve remote schema references.
 
 XML validation and transformation read the local files you select. Quill passes the document and inputs to its bundled Swift helper through local pipes. The helper denies external loads and disables stylesheet file and network access. The schema path is remembered for the open document only.
+
+Update Quill contacts the project’s public GitHub Pages site only on request. The check sends no document text, paths or installed version. A custom proxy host and port are stored in local preferences until cleared. View Releases opens the site in your browser. PowerShell passes the saved file’s parent directory to Terminal using a local Apple event. The directory can be visible in shell history.
 
 Search on Internet sends the selected words to the chosen search provider when invoked. Browser, help, and launch commands can open external applications. Search in Files reads matching local files, including files in folders managed by your sync provider.
 
