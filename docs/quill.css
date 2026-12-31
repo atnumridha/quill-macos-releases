@@ -62,3 +62,23 @@ button{font-size:13px;padding:9px 7px}
 small{display:block;margin:13px 0 0}
 .sheet{gap:24px}
 }
+.guide-intro{padding:clamp(45px,6vw,95px) max(5vw,calc((100vw - 1370px)/2));background:var(--pine);color:var(--paper)}
+.guide h1{max-width:21ch;font-size:clamp(44px,5.3vw,80px)}
+.guide-intro p{max-width:68ch;margin:22px 0 0}
+.guide-intro p:last-child{font-size:15px;color:#c8ded7}
+.guide .sheet>div{min-width:0}
+.guide .sheet img{display:block;max-width:100%;max-height:64vh;border:1px solid var(--edge);margin:0 0 26px}
+.guide dl{margin:15px 0 32px}
+.guide dt{border-top:1px solid var(--edge);font-weight:650;padding-top:14px}
+.guide dd{margin:2px 0 16px;color:var(--muted)}
+.guide code{font-size:.92em}
+.shots button{font-size:14px;padding-inline:8px}
+@media(max-width:1250px) and (min-width:901px),(max-width:760px){
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots button{font-size:13px;padding-inline:3px}
+}
+@media(max-width:540px){
+.hero,.sheet{grid-template-columns:minmax(0,1fr)}
+.guide dd,.guide dt,.sheet p{overflow-wrap:anywhere}
+nav{flex-wrap:wrap;row-gap:8px}
+}

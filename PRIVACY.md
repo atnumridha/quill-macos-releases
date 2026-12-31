@@ -4,6 +4,12 @@ Quill edits local files. The editor has no analytics, advertising SDK, sign-in r
 
 The current macro remains in memory across tabs. Saving a macro stores its name, optional shortcut, recorded text and navigation steps in macOS preferences. Do not record secrets. Modify Shortcut/Delete Macro removes a saved entry. Starting a new recording clears the current in-memory steps.
 
+Digest windows process text and files locally. Closing a digest window keeps its fields in memory until Quill quits. Copying results from a batch includes file names.
+
+Plugins Admin searches a bundled offline catalog. The repository link opens GitHub in your browser. Native plugin registrations, activation state and selected revisions are stored locally in preferences. Removing a plugin leaves the files in place. Imported plugins run with the editor’s access to documents and files.
+
+The Shortcut Mapper stores key assignments locally. Saved Run commands store the name, unexpanded destination and shortcut in macOS preferences until deleted. The Run field history lasts for the current session. Opening a web address sends any expanded text in that URL to the browser and potentially the destination site. Keep sensitive document content out of URLs.
+
 Column Editor saves numeric settings locally in macOS preferences. Its text input stays in memory for the app session. Once inserted, the text is part of the document and follows the normal save and recovery settings.
 
 Workspace roots, project file paths, virtual folder names and a local copy of each project tree, including unsaved project edits, are kept in macOS preferences. Workspace XML contains file references and may include absolute paths. Check these paths before sharing a workspace. To clear a project tree, choose New Workspace in that panel. Remove All clears the Folder as Workspace list.

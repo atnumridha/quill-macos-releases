@@ -6,6 +6,8 @@ const descriptions = {
   xml: 'Quill highlighting matching item tags and attributes in an inventory XML document',
   columns: 'Column Editor set to insert uppercase hexadecimal numbers with zero padding',
   macros: 'Run a Macro Multiple Times with the current recording set to repeat through the end of the file',
+  shortcuts: 'Shortcut Mapper with menu commands, key bindings and categories',
+  plugins: 'Plugins Admin showing JSON Tools selected in the list of six native interfaces',
   themes: 'Style Configurator showing the DarkModeDefault theme for C++',
   tabs: 'Tab Bar preferences including vertical, multi-line, pin and close controls'
 };

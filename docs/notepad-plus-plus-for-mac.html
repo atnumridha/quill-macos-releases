@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moving from Notepad++ to Quill on Mac | Tabs, shortcuts and plugins</title>
+<meta name="description" content="A practical guide to Quill for Notepad++ users on Apple silicon. Open files in tabs, map Ctrl and Alt shortcuts and check XML and JSON plugin compatibility.">
+<link rel="canonical" href="https://atnumridha.github.io/quill-macos-releases/notepad-plus-plus-for-mac.html">
+<link rel="icon" href="images/quill.png">
+<link rel="stylesheet" href="quill.css?v=19">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="images/quill.png" width="51" height="51" alt="">Quill</a>
+<nav aria-label="Main"><a href="#keys">Shortcuts</a><a href="#plugins">Plugins</a><a href="./#release">Download</a></nav></header>
+<main class="guide">
+<div class="guide-intro">
+<h1>Moving from Notepad++ to Quill on Mac</h1>
+<p>Quill is an independent text editor for Apple silicon Macs running macOS 13 or later. It runs natively and uses the Notepad++ 8.9.9.1 menus and keyboard layout as a reference. Some commands and plugin features still differ.</p>
+<p>Start with a copy of a file. The current preview is ad hoc signed and lacks Apple notarization. macOS may block it. Keep your security settings enabled.</p>
+</div>
+<section class="sheet">
+<h2>Open files in tabs</h2>
+<div><p>Choose File → Open and select multiple files, or drop files onto the editor. Each file opens in a tab in the same window. Opening a file that is already there selects its tab. Use <strong>+</strong> for a blank tab.</p>
+<p>Use Control+Tab to switch documents. To choose from a long list, open Window → Windows. In a split view, the list follows the active pane.</p>
+<p>When you close several edited files, <strong>Yes to all</strong> saves the remaining edits. <strong>No to all</strong> discards the remaining edits. Cancel keeps the batch open. An earlier save still changes the file on disk.</p></div>
+</section>
+<section class="sheet" id="keys">
+<h2>Map your keyboard</h2>
+<div><p>Open Settings → Shortcut Mapper. Type <code>new ctrl+n</code> to find the New command by name and key. Ctrl means Control and Alt means Option. Standard Mac Command shortcuts are separate.</p>
+<a href="images/shortcuts.png"><img loading="lazy" src="images/shortcuts.png" alt="Shortcut Mapper showing menu names, keyboard shortcuts and categories"></a>
+<p>To keep two shortcuts for one editing action, open Scintilla commands, double-click a row and choose a key and modifiers. Select Add, then OK. Apply replaces the highlighted key. Cancel discards your changes.</p>
+<dl>
+<dt>Option+C</dt><dd>Open Column Editor to insert text or a number sequence.</dd>
+<dt>Option+Shift+arrow</dt><dd>Extend a rectangular selection.</dd>
+<dt>Control+Shift+P</dt><dd>Play the current macro once.</dd>
+<dt>Control+Option+Shift+J</dt><dd>Open the JSON Tools tree with its default shortcut settings.</dd>
+</dl></div>
+</section>
+<section class="sheet" id="plugins">
+<h2>Check your plugins</h2>
+<div><p>Windows DLLs cannot load into Quill. Plugins → Plugins Admin → Installed shows six native interfaces. Each implements selected features of its Windows counterpart. The Incompatible tab lists Windows-only entries from the bundled reference catalog.</p>
+<a href="images/plugins.png"><img loading="lazy" src="images/plugins.png" alt="Installed tab in Plugins Admin with JSON Tools selected and its Windows reference version shown"></a>
+<dl>
+<dt>XML Tools</dt><dd>Format XML, evaluate XPath or validate against a local schema.</dd>
+<dt>JSON Tools</dt><dd>Pretty print, compress, sort arrays and query a tree. RemesPath assignments can change your document.</dd>
+<dt>JSON Viewer</dt><dd>Browse a tree, format or compress JSON. Viewer and Tools share a Swift engine. Their menus can be turned on and off separately.</dd>
+<dt>MIME Tools, NppConverter and NppExport</dt><dd>Encode text, convert hexadecimal values or export highlighted text.</dd>
+</dl>
+<p>Check the plugin, choose Deactivate and reopen Quill. Select Activate in the Deactivated tab to bring it back. Remove unregisters a plugin and keeps its files for reinstallation. Only import native bundles you trust. They run with access to your files.</p>
+<a class="primary" href="./#release">Get the preview and source</a></div>
+</section>
+</main>
+<footer><div>Quill is independent of the Notepad++ project.</div><a href="./#compatibility">Review compatibility and test reports</a></footer>
+</body>
+</html>

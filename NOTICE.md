@@ -4,7 +4,9 @@ Quill is an independent macOS editor by the Quill contributors. This distributio
 
 ## Upstream work
 
-Notepad++ 8.9.9.1 is copyright Don HO and contributors. The project retains its original notice in NotepadPlusPlus-LICENSE.txt. Upstream source is available at https://github.com/notepad-plus-plus/notepad-plus-plus/tree/v8.9.9.1. This release adapts menu and dialog resources, shortcut tables, icons, language configuration and completion data for an independent AppKit interface. These adaptations were prepared on 2026-12-31. The included property lists and icon files are the editable data used by this build.
+PluginCatalog.plist contains plugin names, versions, author credits and homepages from the Notepad++ [plugin list](https://github.com/notepad-plus-plus/nppPluginList) 2.0 for x64. Run `python3 plugin_list.py /path/to/nppPluginList.dll` with binspec 0.10.0 to regenerate the metadata from resource 101. Quill does not redistribute the DLL or its Windows plugins.
+
+Notepad++ 8.9.9.1 is copyright Don HO and contributors. The project retains its original notice in NotepadPlusPlus-LICENSE.txt. Upstream source is available at https://github.com/notepad-plus-plus/notepad-plus-plus/tree/v8.9.9.1. This release adapts menu and dialog resources, shortcut tables, icons, language configuration and completion data for an independent AppKit interface. These adaptations were prepared on 2026-12-31. The Scintilla shortcut catalog in SciCommand.swift was generated from the ScintillaKeyDefinition table of PowerEditor/src/Parameters.cpp at upstream commit 066c93ac06e2f8d59c5e5f442e60d8306b603163. The included property lists and icon files are the editable data used by this build.
 
 The Debug Info and Command Line Arguments panels adapt the layouts of Notepad++ dialogs 1750 and 1755. Quill supplies its own macOS-specific instructions and diagnostics.
 

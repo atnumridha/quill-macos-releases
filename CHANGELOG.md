@@ -1,5 +1,16 @@
 # Quill changelog
 
+## 1.5.0-rc.19 · Development candidate
+
+- Fixed an issue where a new edit after Save All could be grouped with an edit already saved and left unmarked.
+
+- Added Save All Confirmation and multiple-document Save dialogs. Cancelling a close batch keeps the tabs open.
+- Added live text and multi-file digest windows for all four Tools algorithms. File reads run in the background. Empty and multiple selections leave the clipboard alone.
+- Added Plugins Admin with the offline 225-entry reference catalog, independent activation for the two JSON menus, local native bundle updates and a fresh-launch test.
+- Added the 96 Scintilla commands and 70 default bindings from the reference shortcut table. The Scintilla shortcut dialog supports multiple bindings, staged edits and conflict checks.
+- Added the Run dialog, variable expansion, saved destinations, and support for modifying and deleting saved Run entries in the Shortcut Mapper.
+- Replaced the shortcut prompt with a searchable five-tab Shortcut Mapper using the extracted dialog geometry. Added persistent shortcuts for menu actions, native plugin actions and editor commands. Saved macros can also be modified, cleared or deleted from the mapper.
+
 ## 1.5.0-rc.18 · Development candidate
 
 - Restricted status bar painting to its own bounds and added rendered C++ and XML checks to catch obscured editor content.
