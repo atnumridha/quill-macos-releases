@@ -22,7 +22,7 @@ h1{font-size:clamp(60px,6.2vw,99px)}
 .primary:hover{background:#ffc375}
 small{font-size:14px;margin-left:14px;white-space:nowrap}
 figure{margin:0;min-width:0}
-.shots{display:flex;flex-wrap:wrap;gap:3px}
+.shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}
 button{padding:10px 12px 11px;border:0;border-top:3px solid transparent;background:#24564f;color:white;font-weight:550;line-height:1.2;cursor:pointer;font-family:inherit;font-size:15px}
 button:hover{background:#33685f}
 button[aria-pressed=true]{border-color:var(--pen);background:#efefef;color:var(--ink)}
@@ -74,6 +74,10 @@ small{display:block;margin:13px 0 0}
 .guide code{font-size:.92em}
 .shots button{font-size:14px;padding-inline:8px}
 @media(max-width:1250px) and (min-width:901px),(max-width:760px){
+.shots{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shots button{font-size:13px;padding-inline:3px}
+}
+@media(max-width:510px){
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .shots button{font-size:13px;padding-inline:3px}
 }

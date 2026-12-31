@@ -2,6 +2,8 @@
 
 Quill edits local files. The editor has no analytics, advertising SDK, sign-in requirement, or automatic license checks. Changes to settings are stored through macOS preferences. macOS may maintain recent documents, saved state, and diagnostic reports. Clipboard commands use the system clipboard. Saved macros can include text you typed.
 
+Quill keeps the last Open or Save As directory, any custom default directory and up to 30 recently closed file paths in local preferences. The history defaults to 10 entries. To remove Quill’s closed file paths, use Empty Recent Files List in the File menu. Set the maximum to 0 in Preferences → Recent Files History to stop keeping them. If you turn off Don’t check at launch time, Quill checks whether each path exists at startup. This may access mounted network drives. These controls are independent of macOS recent documents and Quill session recovery.
+
 The current macro remains in memory across tabs. Saving a macro stores its name, optional shortcut, recorded text and navigation steps in macOS preferences. Do not record secrets. Modify Shortcut/Delete Macro removes a saved entry. Starting a new recording clears the current in-memory steps.
 
 Digest windows process text and files locally. Closing a digest window keeps its fields in memory until Quill quits. Copying results from a batch includes file names.
@@ -31,5 +33,7 @@ The native extension loader runs imported code inside the app with your user per
 ## Session recovery
 
 By default, Quill remembers open paths, tab state, selections and unsaved text in a local, unencrypted file at `~/Library/Application Support/Quill/backup/session.plist`. It checks for changes every seven seconds. Quitting with session snapshots enabled can leave edits in this file without saving them to the original documents. Save important work explicitly. Only one running instance can own recovery at a time.
+
+File-backed documents opened under Large File Restriction keep their paths and view state in the session. Their unsaved text is excluded from periodic snapshots and automatic save-time backups are skipped. Save changes explicitly before closing the file.
 
 In Preferences → Backup, turn off session snapshots to remove draft text from the current recovery file or turn off session memory to remove the entire recovery file. These actions leave open documents in memory. Backup on save is off by default. If enabled, it writes separate .bak files that remain until you remove them. Exported session XML includes file paths and view state and excludes draft content.

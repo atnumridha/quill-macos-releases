@@ -1,5 +1,28 @@
 # Quill changelog
 
+## 1.5.0-rc.20 · Development candidate
+
+- Added Light mode, Dark mode and Follow macOS. Switch between seven dark tones or customize twelve interface colors. Each mode remembers its editor theme and icon choices.
+- Added the 48-color picker to Dark Mode, toolbar colors and Style Configurator. More Colors opens the native color panel.
+
+- Added Preferences → Print. Print and Print Now share margins, syntax colors, line numbers, form-feed page breaks and configurable headers and footers. Print defaults to the selected text when available. Print Now sends the entire document.
+
+- Added Preferences → Editing 2, Control-click and Control-drag multi-editing, and simultaneous typing and deletion.
+- Added 113 control and non-printing character labels, Unicode code point display, and CR, LF and CRLF indicators. Show Symbol settings now follow you across tabs.
+
+- Added Preferences → Performance, file size checks before opening very large files and per-feature exceptions. Restricted files skip automatic snapshots of their contents and backup copies on save.
+- Syntax highlighting now follows scrolling in unrestricted files above the previous cutoff. Word Wrap applies across tabs. Double-clicking recognized web links opens the default browser.
+
+- Added Preferences → Delimiter with a multiline preview, custom word characters and a whitespace warning. Control-double-click selects text inside a delimiter pair.
+
+- Restored the compact Language menu from the installer. Preferences → Language can switch to a flat menu on relaunch or hide individual languages immediately.
+- Updated SQL syntax highlighting to handle configurable backslash escapes, doubled quotes, quoted text spanning lines, and case-insensitive keywords.
+
+- Added Default Directory and Recent Files History. The File menu now restores closed files across launches. Folder drops open a workspace or load files recursively in tabs, with a prompt above 200 files.
+
+- Added Preferences → Indentation with per-language tab width, tabs or spaces, Backspace behavior and three auto-indent modes.
+- Applied tab width to the editor, indentation guides, column selection, macro navigation, whitespace conversion and status bar.
+
 ## 1.5.0-rc.19 · Development candidate
 
 - Fixed an issue where a new edit after Save All could be grouped with an edit already saved and left unmarked.

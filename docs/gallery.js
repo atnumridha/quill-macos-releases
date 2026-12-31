@@ -1,6 +1,9 @@
 const buttons = document.querySelectorAll('.shots button');
 const image = document.querySelector('#screen');
 const descriptions = {
+  dark: 'A C++ file with syntax colors, two tabs and the original dark toolbar in Quill',
+  tones: 'Dark Mode preferences with seven preset tones and twelve custom colors',
+  printing: 'Print preferences with line numbers, margins, and a page number in the right header',
   editor: 'Quill editing C++ with two tabs, a bookmark, folding controls and a status bar',
   json: 'Quill showing a RemesPath filter, two matching values and the selected name in the original JSON document',
   xml: 'Quill highlighting matching item tags and attributes in an inventory XML document',
