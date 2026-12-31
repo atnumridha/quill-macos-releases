@@ -4,6 +4,8 @@ Quill edits local files. The editor has no analytics, advertising SDK, sign-in r
 
 Workspace roots, project file paths, virtual folder names and a local copy of each project tree, including unsaved project edits, are kept in macOS preferences. Workspace XML contains file references and may include absolute paths. Check these paths before sharing a workspace. To clear a project tree, choose New Workspace in that panel. Remove All clears the Folder as Workspace list.
 
+JSON Tools stores up to 16 recent RemesPath queries locally in `~/Library/Application Support/Quill/JsonTools/recentRemesPathQueries.json5` on quit or when you open query history. Queries can contain literal values from your data. To remove the history, quit Quill and delete this file.
+
 JSON schema validation reads local files selected in the picker or listed in ~/Library/Application Support/Quill/JsonTools/schemasToFnamePatterns.json. That file can contain private paths and filename patterns. Remove a mapping to disable that automatic validation rule. Quill sends document text to its bundled JSON helper through local pipes. The helper does not retrieve remote schema references.
 
 XML validation and transformation read the local files you select. Quill passes the document and inputs to its bundled Swift helper through local pipes. The helper denies external loads and disables stylesheet file and network access. The schema path is remembered for the open document only.

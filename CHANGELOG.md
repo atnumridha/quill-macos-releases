@@ -1,5 +1,15 @@
 # Quill changelog
 
+## 1.5.0-rc.16 · Development candidate
+
+- Added Regex search to JSON, REGEX tree input, optional comma and tab detection, three CSV header modes and source navigation for capture groups and quoted fields. The editor now exposes 23 of the 29 JSON Tools settings.
+
+- Added the INI tree, INI theme styles, source navigation, value assignments and a local recent RemesPath queries tab.
+
+- Added the original JSON Tools toolbar and tree icons, configurable button order, and shortcut preferences. JSON Tools takes precedence over JSON Viewer for the two shared shortcuts when enabled.
+
+- Added the native JSON Tools Sort arrays panel with all five sort methods, reverse order, RemesPath targets, child array sorting and single-step undo. The reference is the [JsonTools v8.6 SortForm](https://github.com/molsonkiko/JsonToolsNppPlugin/blob/v8.6/JsonToolsNppPlugin/Forms/SortForm.cs).
+
 ## 1.5.0-rc.15 · Development candidate
 
 - Added 20 JSON Tools properties, including all seven JSON formatting options. Pretty printing now defaults to four spaces. Enable remember_comments before formatting to preserve comments. Duplicate keys and unmodified number tokens retain their spelling.

@@ -12,6 +12,8 @@ Each public binary release must include a matching source archive containing all
 
 PluginControls.plist reproduces dialog metadata from JSON Viewer 2.2.0.0, copyright 2016 Kapil Ratnani. See JSONViewer-LICENSE.txt for its MIT license. The same file contains adapted XML Tools 3.1.1.13 dialog metadata (Copyright © 2005–2022, XML Tools contributors) under GPLv3. Quill adapts these controls to AppKit. See LICENSE and https://github.com/morbac/xmltools/tree/3.1.1.13 for the original resources. Run `python3 plugin_resources.py <folder>` with binspec and the pinned NPPJSONViewer.zip, NPPJSONViewer.dll, XMLTools.zip and XMLTools.dll to regenerate the definitions. QuillXML links to the libxml2 and libxslt libraries provided by macOS.
 
+Toolbar/JsonTools contains unmodified toolbar and tree artwork from [JsonToolsNppPlugin v8.6](https://github.com/molsonkiko/JsonToolsNppPlugin/tree/v8.6/JsonToolsNppPlugin/Resources), copyright 2022–2026 Mark Johnston Olson. These files retain their Apache License 2.0 terms in JSONTools-LICENSE.txt.
+
 JsonToolsNppPlugin v8.6 by molsonkiko and contributors is the behavior reference for the independent Swift schema helper, JSON commands, settings, query evaluator, diagnostic grid and JSON dialogs. Tests/schema_cases.py reads separately supplied test inputs from https://github.com/molsonkiko/JsonToolsNppPlugin/tree/v8.6. The upstream C# tests and third-party sample documents are not bundled.
 
 FunctionRules.plist adapts the Notepad++ 8.9.9.1 installer’s functionList definitions to Foundation regular expressions. The adaptation script is function_rules.py. The comparison runner in Tests/Functions uses the upstream PowerEditor/Test/FunctionList folder separately and normalizes Windows line endings.
