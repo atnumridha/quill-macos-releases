@@ -21,7 +21,7 @@ File,41009,Close All to the Left,command:,resolved,Not run,Native handler
 File,41018,Close All to the Right,command:,resolved,Not run,Native handler
 File,41024,Close All Unchanged,command:,resolved,Not run,Native handler
 File,41016,Move to Recycle Bin,command:,resolved,Not run,Native handler
-File,41012,Load Session...,command:,resolved,Not run,Local paths only
+File,41012,Load Session...,command:,resolved,Not run,Local paths and one tab bar
 File,41013,Save Session...,command:,resolved,Not run,Saved documents only
 File,41010,Print...,print:,resolved,Not run,Native handler
 File,1001,Print Now,command:,resolved,Not run,Native handler
@@ -432,7 +432,7 @@ Language,46250,Define your language...,command:,resolved,Not run,Keyword and com
 Language,46300,Open User Defined Language folder...,command:,resolved,Not run,Keyword and comment mode
 Language,46301,Notepad++ User Defined Languages Collection,command:,resolved,Not run,Keyword and comment mode
 Language,46180,User-Defined,command:,resolved,Not run,Keyword and comment mode
-Settings,48011,Preferences...,command:,resolved,Not run,Nine recovered categories and editor font
+Settings,48011,Preferences...,command:,resolved,Not run,Ten recovered categories and editor font
 Settings,46001,Style Configurator...,command:,resolved,Not run,Native handler
 Settings,48009,Shortcut Mapper...,command:,resolved,Not run,Native handler
 Settings,48005,Import plugin(s)...,command:,resolved,Not run,Quill bundles only

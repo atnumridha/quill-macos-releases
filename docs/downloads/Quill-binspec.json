@@ -62,7 +62,7 @@
     "architecture": "aarch64",
     "format": "Mach-O",
     "os": "darwin",
-    "sha256": "824d5fc7077f49aa6b384b03af46fc4a7b521526174a50267925e5f1185772f9",
+    "sha256": "d190baf6783273ef82baa6cfd3daf09899d37c54989ded7c5cd30e51af32eb39",
     "generator": "binspec 0.10.0"
   },
   "optionalPlugins": [

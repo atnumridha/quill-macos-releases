@@ -1,6 +1,7 @@
 sandbox_extension_consume failed: 1 (Operation not permitted)
 PASS: 23 themes, C++ style configuration, preview and rollback
 PASS: preferences, five toolbar styles, tab position, search preferences, insertion pairs, word completion, new-document defaults
+PASS: XML sessions, CRLF and Unicode selections, backups, recovery, lock, conflicts and opt-out
 Launch tabs 1 visible 1
 Plus button tabs 2 visible 1
 New document tabs 3 visible 1
@@ -34,3 +35,4 @@ PASS round trip testfiles/small/subsmall/simple_json_with_unicode.json
 PASS round trip testfiles/small/subsmall/sort form example.json
 PASS round trip testfiles/small/subsmall/weird_keys.json
 PASS round trip testfiles/tweet_schema.json
+PASS: real application quit and relaunch with unsaved text
