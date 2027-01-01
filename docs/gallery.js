@@ -6,7 +6,7 @@ const descriptions = {
   printing: 'Print preferences with line numbers, margins, and a page number in the right header',
   editor: 'Quill editing C++ with two tabs, a bookmark, folding controls and a status bar',
   json: 'Quill showing a RemesPath filter, two matching values and the selected name in the original JSON document',
-  xml: 'Quill highlighting matching item tags and attributes in an inventory XML document',
+  xmlerrors: 'XML Tools highlights two invalid stock quantities in yellow below lines two and three in Quill',
   columns: 'Column Editor set to insert uppercase hexadecimal numbers with zero padding',
   macros: 'Run a Macro Multiple Times with the current recording set to repeat through the end of the file',
   shortcuts: 'Shortcut Mapper with menu commands, key bindings and categories',

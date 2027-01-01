@@ -7,7 +7,7 @@
 <meta name="description" content="A practical guide to Quill for Notepad++ users on Apple silicon. Open files in tabs, map Ctrl and Alt shortcuts and check XML and JSON plugin compatibility.">
 <link rel="canonical" href="https://atnumridha.github.io/quill-macos-releases/notepad-plus-plus-for-mac.html">
 <link rel="icon" href="images/quill.png">
-<link rel="stylesheet" href="quill.css?v=22">
+<link rel="stylesheet" href="quill.css?v=23">
 </head>
 <body>
 <header><a class="brand" href="./"><img src="images/quill.png" width="51" height="51" alt="">Quill</a>
@@ -76,6 +76,12 @@
 <dt>JSON Viewer</dt><dd>Search full keys and values, then right-click a node to copy its path or expand that branch. Control-scroll to zoom. Double-click the percentage to reset it. Viewer and Tools share a Swift engine. Their menus can be turned on and off separately.</dd>
 <dt>MIME Tools, NppConverter and NppExport</dt><dd>Encode text, convert hexadecimal values or export highlighted text.</dd>
 </dl>
+<h3 id="xml-validation">Check XML syntax and validate a schema on Mac</h3>
+<p>Choose Plugins → XML Tools → Check XML syntax now. With text selected, Quill checks only that fragment. Clear the selection to check the whole tab. To check data types and required elements, choose Validate now and select a local XSD file.</p>
+<p>In this example the schema requires integer stock quantities. Both <code>ten</code> and <code>?</code> fail validation. Next error and Previous error move the caret between the affected lines. Press Escape to clear the messages without changing the document.</p>
+<a href="images/xmlerrors.png"><img loading="lazy" src="images/xmlerrors.png" alt="Two XML schema errors below the invalid stock quantities on lines two and three"></a>
+<p>Open XML Tools → Options and change Error display mode to Dialog for a report you can copy or Alert for a pop-up. Under Toolbar, choose which XML commands to keep visible. Quill uses the XML libraries in macOS and rejects DOCTYPE declarations and external references.</p>
+<details><summary>See the XML toolbar options</summary><a href="images/xmlbuttons.png"><img loading="lazy" src="images/xmlbuttons.png" alt="Toolbar settings in XML Tools Options"></a></details>
 <h3>Find an XML element by its position</h3>
 <p>Open Plugins → XML Tools → Options and turn on Add node position in XPath. In <code>&lt;r&gt;&lt;a/&gt;&lt;a&gt;text&lt;/a&gt;&lt;/r&gt;</code>, place the caret inside <code>text</code>. Current XML Path copies <code>/r/a[2]</code>. The status bar can show an element’s ID or name in place of its position. Clear Identity attribute names to hide those values.</p>
 <div class="plugin-examples">

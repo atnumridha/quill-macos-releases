@@ -53,6 +53,24 @@ def verify(folder):
             evidence = (folder / "Plugin-verification.txt").read_text()
             require("128/128 XML formatter outputs match QuickXml" in evidence, "XML formatting report")
             require("5572/5572 XML path outputs match QuickXml" in evidence, "XML path report")
+        if int(meta["bundleBuild"]) >= 38:
+            require(meta.get("xmlToolbarComparison"), "XML toolbar reference comparison")
+            for name in ("XMLAnnotations.swift", "PluginToolbar.swift", "Plugins/XMLWorker.swift"):
+                require(source.getinfo("Quill/"+name).file_size > 0, name)
+            raw = source.read("Quill/XMLToolbar.plist")
+            require(raw == app.read(prefix+"Resources/XMLToolbar.plist"), "XML toolbar metadata")
+            buttons = plistlib.loads(raw)
+            require(len(buttons) == len({b["key"] for b in buttons}) == 19, "XML toolbar buttons")
+            images = {f"bitmap-{b['bitmap']}.bmp" for b in buttons}
+            images.update(f"icon_group-{b[mode]}.ico" for mode in ("light", "dark") for b in buttons)
+            require(len(images) == 57, "XML toolbar artwork count")
+            for name in images:
+                path = "Toolbar/XMLTools/" + name
+                require(source.read("Quill/"+path) == app.read(prefix+"Resources/"+path), path)
+            controls = plistlib.loads(source.read("Quill/PluginControls.plist"))["dialog_2003"]
+            require([(c["id"], c["role"]) for c in controls] == [(1, "button"), (2010, "textarea")],
+                    "XML information dialog")
+            require("inline annotations, dialog, alert and navigation" in evidence, "XML diagnostic report")
         icons = [p for p in source.namelist() if p.startswith("Quill/Toolbar/") and p.endswith((".ico", ".rgba"))]
         require(bool(icons), "missing icon resources")
         for path in icons:

@@ -1,0 +1,22 @@
+{
+  "version": "1.5.0-rc.23",
+  "referenceAudits": true,
+  "commit": "d5b31f04261e747bf055a8c0800cb2530d7f1481",
+  "bundleBuild": "38",
+  "sourcesFixtures": true,
+  "xmlFormatterComparison": true,
+  "pluginResourceAudit": true,
+  "xmlToolbarComparison": true,
+  "loopback": true,
+  "architecture": "arm64",
+  "minimumMacOS": "13.0",
+  "signing": "ad hoc, local evaluation only",
+  "swift": "Apple Swift version 6.4 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)\nTarget: arm64-apple-macosx27.0.0",
+  "fixtures": true,
+  "iniFixtures": true,
+  "functionFixtures": true,
+  "schemaFixtures": true,
+  "csvFixtures": true,
+  "statementFixtures": true,
+  "license": "GPL-3.0-only"
+}

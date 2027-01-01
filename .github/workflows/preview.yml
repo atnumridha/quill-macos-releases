@@ -32,6 +32,7 @@ jobs:
           test "$(unzip -p "Quill-$version-source.zip" Quill/VERSION)" = "$version"
           test -s PREVIEW.md
           python3 -I ../../../verify_release.py "$PWD"
+          python3 -B -E -s ../../../verify_site.py
       - name: Create prerelease with the verified files
         shell: bash
         env:

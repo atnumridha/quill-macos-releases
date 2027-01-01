@@ -1,5 +1,13 @@
 # Quill changelog
 
+## 1.5.0-rc.23 · Development candidate
+
+- XML Tools now shows syntax and schema errors inline. Choose Dialog or Alert in Options for a separate report. Navigate errors in the active tab and clear them with Escape or an edit.
+
+- Show All Characters now offers the compact symbol menu from its arrow and the full Show Symbol menu on right-click.
+
+- Added the JSON Viewer toolbar shortcut and 19 XML Tools buttons with the original standard, light and dark artwork. Use XML Tools → Options → Toolbar to choose buttons. Quill also reads toolbarButtonsConf.xml at startup.
+
 ## 1.5.0-rc.22 · Development candidate
 
 - The two Current XML Path commands now copy paths. XML Tools shows the live path in the status bar and includes options for identity attributes, node positions, XML character conversions, validation limits and formatting.
