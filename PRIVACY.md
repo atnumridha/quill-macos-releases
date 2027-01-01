@@ -8,6 +8,10 @@ The current macro remains in memory across tabs. Saving a macro stores its name,
 
 Digest windows process text and files locally. Closing a digest window keeps its fields in memory until Quill quits. Copying results from a batch includes file names.
 
+XML Tools displays path and identity attribute values locally in the status bar unless you disable the display or clear the attribute list in Options. Current XML Path commands copy the path to the system clipboard.
+
+The XML Tools About dialog links to the upstream project on GitHub. Its Donate button opens the original XML Tools project's PayPal page in your browser. Neither link includes document data. JSON Viewer credits include upstream links and an email address that opens your mail client.
+
 Plugins Admin searches a bundled offline catalog. The repository link opens GitHub in your browser. Native plugin registrations, activation state and selected revisions are stored locally in preferences. Removing a plugin leaves the files in place. Imported plugins run with the editor’s access to documents and files.
 
 The Shortcut Mapper stores key assignments locally. Saved Run commands store the name, unexpanded destination and shortcut in macOS preferences until deleted. The Run field history lasts for the current session. Opening a web address sends any expanded text in that URL to the browser and potentially the destination site. Keep sensitive document content out of URLs.
@@ -25,6 +29,8 @@ JSON schema validation reads local files selected in the picker or listed in ~/L
 XML validation and transformation read the local files you select. Quill passes the document and inputs to its bundled Swift helper through local pipes. The helper denies external loads and disables stylesheet file and network access. The schema path is remembered for the open document only.
 
 Update Quill contacts the project’s public GitHub Pages site only on request. The check sends no document text, paths or installed version. A custom proxy host and port are stored in local preferences until cleared. View Releases opens the site in your browser. PowerShell passes the saved file’s parent directory to Terminal using a local Apple event. The directory can be visible in shell history.
+
+By default, closing Find or quitting with it open saves the search options, window size and position, and up to ten recent entries each for search terms, replacements, file filters and directories. These values are stored unencrypted in local macOS preferences. Entries longer than 2,047 UTF-16 units are excluded from saved history. Right-click any tab in the Find window to clear the histories or turn off Remember Searches Between Launches. Turning retention off removes the saved histories while leaving the current fields and lists in memory. Settings and window geometry still persist.
 
 Search on Internet sends the selected words to the chosen search provider when invoked. Browser, help, and launch commands can open external applications. Search in Files reads matching local files, including files in folders managed by your sync provider.
 

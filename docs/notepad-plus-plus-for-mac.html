@@ -7,7 +7,7 @@
 <meta name="description" content="A practical guide to Quill for Notepad++ users on Apple silicon. Open files in tabs, map Ctrl and Alt shortcuts and check XML and JSON plugin compatibility.">
 <link rel="canonical" href="https://atnumridha.github.io/quill-macos-releases/notepad-plus-plus-for-mac.html">
 <link rel="icon" href="images/quill.png">
-<link rel="stylesheet" href="quill.css?v=21">
+<link rel="stylesheet" href="quill.css?v=22">
 </head>
 <body>
 <header><a class="brand" href="./"><img src="images/quill.png" width="51" height="51" alt="">Quill</a>
@@ -71,11 +71,18 @@
 <div><p>Windows DLLs cannot load into Quill. Plugins → Plugins Admin → Installed shows six native interfaces. Each implements selected features of its Windows counterpart. The Incompatible tab lists Windows-only entries from the bundled reference catalog.</p>
 <a href="images/plugins.png"><img loading="lazy" src="images/plugins.png" alt="Installed tab in Plugins Admin with JSON Tools selected and its Windows reference version shown"></a>
 <dl>
-<dt>XML Tools</dt><dd>Format XML, evaluate XPath or validate against a local schema.</dd>
+<dt>XML Tools</dt><dd>Copy the path at the caret with Current XML Path. Open Options to show node positions or change the identity attributes shown in the status bar. You can also evaluate XPath or validate against a local schema. Apply to all open files stays on until you turn it off.</dd>
 <dt>JSON Tools</dt><dd>Choose Open JSON tree viewer for a JSON array of inventory items. Enter <code>@[:][@.stock &gt; 0].name</code> and select Submit query to list the names of items in stock. Click a result to jump to its source. RemesPath assignments change your document.</dd>
-<dt>JSON Viewer</dt><dd>Browse a tree, format or compress JSON. Viewer and Tools share a Swift engine. Their menus can be turned on and off separately.</dd>
+<dt>JSON Viewer</dt><dd>Search full keys and values, then right-click a node to copy its path or expand that branch. Control-scroll to zoom. Double-click the percentage to reset it. Viewer and Tools share a Swift engine. Their menus can be turned on and off separately.</dd>
 <dt>MIME Tools, NppConverter and NppExport</dt><dd>Encode text, convert hexadecimal values or export highlighted text.</dd>
 </dl>
+<h3>Find an XML element by its position</h3>
+<p>Open Plugins → XML Tools → Options and turn on Add node position in XPath. In <code>&lt;r&gt;&lt;a/&gt;&lt;a&gt;text&lt;/a&gt;&lt;/r&gt;</code>, place the caret inside <code>text</code>. Current XML Path copies <code>/r/a[2]</code>. The status bar can show an element’s ID or name in place of its position. Clear Identity attribute names to hide those values.</p>
+<div class="plugin-examples">
+<a href="images/xmloptions.png"><img loading="lazy" src="images/xmloptions.png" alt="XML Tools Options showing XPath, status bar, conversion and indentation settings"></a>
+<a href="images/viewer.png"><img loading="lazy" src="images/viewer.png" alt="JSON Viewer showing the matching child value and its path JSON.a[0].child"></a>
+</div>
+<h3>Manage installed plugins</h3>
 <p>Check the plugin, choose Deactivate and reopen Quill. Select Activate in the Deactivated tab to bring it back. Remove unregisters a plugin and keeps its files for reinstallation. Only import native bundles you trust. They run with access to your files.</p>
 <a class="primary" href="./#release">Get the preview and source</a></div>
 </section>

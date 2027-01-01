@@ -1,5 +1,18 @@
 # Quill changelog
 
+## 1.5.0-rc.22 · Development candidate
+
+- The two Current XML Path commands now copy paths. XML Tools shows the live path in the status bar and includes options for identity attributes, node positions, XML character conversions, validation limits and formatting.
+
+- XML Tools now detects XML declarations, formats with each tab’s indentation settings and offers indent-only formatting and an optional Apply to all open files mode. Selection conversions keep their results selected. The About dialog identifies the original project.
+
+- JSON Viewer now searches full keys and values, displays paths such as JSON.items[0].name, and supports copying individual fields and expanding or collapsing one branch. The dock uses the original button artwork and supports Control-scroll zoom and double-click reset. The About panel includes upstream credits.
+
+- Find in Projects now requires a selected, open panel. Closing a panel removes it from the search and replacement targets.
+
+- Added five rectangular Find dialog tabs with Control+Tab navigation. The dialog remembers its location, width, compact layout and search settings. Incremental search now counts matches by default.
+- Added local history for searches, replacements, file filters and directories. Right-click a search tab to clear history or disable retention between launches.
+
 ## 1.5.0-rc.21 · Development candidate
 
 - Matched the editor’s separate line number, bookmark, change history and fold margins to the upstream widths. Added visible-line sizing, saved-line markers, tree connectors, recursive fold gestures and the original bookmark artwork.

@@ -44,6 +44,15 @@ def verify(folder):
             require(source.read("Quill/" + name) == app.read(prefix + "Resources/" + name)
                     == (folder / name).read_bytes(), name)
         require(source.read("Quill/CHANGELOG.md") == (folder / "CHANGELOG.md").read_bytes(), "changelog")
+        if int(meta["bundleBuild"]) >= 37:
+            require(meta.get("xmlFormatterComparison") and meta.get("pluginResourceAudit"), "XML and plugin audits")
+            for name in ("PluginControls.plist", "PluginLabels.plist"):
+                require(source.read("Quill/"+name) == app.read(prefix+"Resources/"+name), name)
+            for name in ("Tests/xml_format_cases.py", "XMLPath.swift", "XMLOptions.swift", "Viewer.swift"):
+                require(source.getinfo("Quill/"+name).file_size > 0, name)
+            evidence = (folder / "Plugin-verification.txt").read_text()
+            require("128/128 XML formatter outputs match QuickXml" in evidence, "XML formatting report")
+            require("5572/5572 XML path outputs match QuickXml" in evidence, "XML path report")
         icons = [p for p in source.namelist() if p.startswith("Quill/Toolbar/") and p.endswith((".ico", ".rgba"))]
         require(bool(icons), "missing icon resources")
         for path in icons:
